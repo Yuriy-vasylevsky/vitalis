@@ -1,0 +1,201 @@
+{
+  "http_checks": [
+    {
+      "path": "/api/v1/health",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/health",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/scores",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/activity",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/sleep",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/heart",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/history",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/scores",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/sleep",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/activity",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/heart",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/history",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/scores",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/sleep",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/activity",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/heart",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/history",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard?date=2026-08-13",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard?date=2026-07-02",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/docs",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/openapi.json",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/profiles/not-uuid/scores",
+      "method": "GET",
+      "status": 422
+    },
+    {
+      "path": "/api/v1/profiles",
+      "method": "POST",
+      "status": 405
+    }
+  ],
+  "all_endpoint_profile_reads_passed": true,
+  "before": {
+    "working": {
+      "path": "C:\\Projects\\VITALIS\\local-data\\development\\analytics.sqlite",
+      "sha256": "16e93f8394182e8682a624636e1fe52c473b37dab9fc2c2d006de0f33fb492fe"
+    },
+    "original": {
+      "path": "C:\\Projects\\VITALIS\\local-data\\task004-verified\\analytics.sqlite",
+      "sha256": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a"
+    },
+    "backup": {
+      "path": "C:\\Projects\\VITALIS\\local-data\\historical-backups\\task0052\\analytics-legacy.sqlite",
+      "sha256": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a"
+    },
+    "disposable": {
+      "path": "C:\\Projects\\VITALIS\\documentation\\task0051-remediation\\evidence-run1\\migrated-original.sqlite",
+      "sha256": "7c65ea5d230597d0eb2b065cf1a0ce3010bc5604efcc677916da829c8060f8c3"
+    }
+  },
+  "after": {
+    "working": {
+      "path": "C:\\Projects\\VITALIS\\local-data\\development\\analytics.sqlite",
+      "sha256": "16e93f8394182e8682a624636e1fe52c473b37dab9fc2c2d006de0f33fb492fe"
+    },
+    "original": {
+      "path": "C:\\Projects\\VITALIS\\local-data\\task004-verified\\analytics.sqlite",
+      "sha256": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a"
+    },
+    "backup": {
+      "path": "C:\\Projects\\VITALIS\\local-data\\historical-backups\\task0052\\analytics-legacy.sqlite",
+      "sha256": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a"
+    },
+    "disposable": {
+      "path": "C:\\Projects\\VITALIS\\documentation\\task0051-remediation\\evidence-run1\\migrated-original.sqlite",
+      "sha256": "7c65ea5d230597d0eb2b065cf1a0ce3010bc5604efcc677916da829c8060f8c3"
+    }
+  },
+  "database_before": {
+    "schema": 2,
+    "counts": {
+      "analytics_results": 542,
+      "analytics_runs": 545,
+      "analytics_approval_ledger": 15,
+      "analytics_component_approvals": 1585
+    },
+    "integrity": "ok",
+    "foreign_key_check": []
+  },
+  "database_after": {
+    "schema": 2,
+    "counts": {
+      "analytics_results": 542,
+      "analytics_runs": 545,
+      "analytics_approval_ledger": 15,
+      "analytics_component_approvals": 1585
+    },
+    "integrity": "ok",
+    "foreign_key_check": []
+  },
+  "analytics_modules_unchanged": 21,
+  "current_algorithm_bundle_matches_saved_0_2_1": true,
+  "probe_transport": "client_closes_after_complete_body_no_retries"
+}

@@ -1,0 +1,20 @@
+﻿{
+    "listeners":  [
+                      {
+                          "LocalAddress":  "127.0.0.1",
+                          "LocalPort":  8000
+                      },
+                      {
+                          "LocalAddress":  "192.168.1.101",
+                          "LocalPort":  3000
+                      }
+                  ],
+    "proxy_load_failures":  0,
+    "proxy_profiles":  3,
+    "address":  "192.168.1.101",
+    "listeners_after_stop":  [
+
+                             ],
+    "physical_iphone_tested":  false,
+    "stop_exit":  0
+}

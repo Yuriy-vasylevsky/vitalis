@@ -1,0 +1,8 @@
+﻿{
+    "stop_exit":  null,
+    "physical_iphone_tested":  false,
+    "listeners_after_stop":  [
+
+                             ],
+    "address":  "192.168.1.101"
+}

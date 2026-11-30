@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "http_checks": 27,
+  "unchanged_databases": 4,
+  "counts": {
+    "analytics_results": 542,
+    "analytics_runs": 545,
+    "analytics_approval_ledger": 15,
+    "analytics_component_approvals": 1585
+  },
+  "unchanged_analytics_modules": 21
+}
+

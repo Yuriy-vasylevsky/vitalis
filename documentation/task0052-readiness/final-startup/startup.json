@@ -1,0 +1,17 @@
+{
+  "schema2": {
+    "http": {
+      "status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    "startup": "PASS",
+    "explicit_database": "C:\\Projects\\VITALIS\\local-data\\development\\analytics.sqlite"
+  },
+  "legacy": {
+    "exit_code": 3,
+    "clear_migration_error": true,
+    "database_unchanged": true
+  }
+}

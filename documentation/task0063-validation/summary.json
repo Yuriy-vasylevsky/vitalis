@@ -1,0 +1,386 @@
+{
+  "runs": {
+    "api-matrix-close": [
+      {
+        "workload": "interactive",
+        "clients": 1,
+        "seconds": 0.2972050999997009,
+        "requests": 4,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 5,
+        "seconds": 1.3168824000003951,
+        "requests": 20,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 10,
+        "seconds": 3.094711699999607,
+        "requests": 40,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 20,
+        "seconds": 5.710297599998739,
+        "requests": 80,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 1,
+        "seconds": 23.258260200000223,
+        "requests": 10,
+        "failures": 1,
+        "failure_types": {
+          "ConnectionResetError": 1
+        },
+        "failed_routes": {
+          "scores": 1
+        }
+      },
+      {
+        "workload": "bulk",
+        "clients": 5,
+        "seconds": 35.89540750000015,
+        "requests": 50,
+        "failures": 2,
+        "failure_types": {
+          "ConnectionResetError": 2
+        },
+        "failed_routes": {
+          "history": 1,
+          "scores": 1
+        }
+      },
+      {
+        "workload": "bulk",
+        "clients": 10,
+        "seconds": 47.09136980000039,
+        "requests": 100,
+        "failures": 5,
+        "failure_types": {
+          "ConnectionResetError": 5
+        },
+        "failed_routes": {
+          "heart": 3,
+          "scores": 2
+        }
+      },
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 104.35657680000077,
+        "requests": 200,
+        "failures": 19,
+        "failure_types": {
+          "ConnectionResetError": 19
+        },
+        "failed_routes": {
+          "scores": 8,
+          "history": 6,
+          "activity": 3,
+          "heart": 2
+        }
+      }
+    ],
+    "api-matrix-keepalive": [
+      {
+        "workload": "interactive",
+        "clients": 1,
+        "seconds": 0.43922550000024785,
+        "requests": 6,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 5,
+        "seconds": 1.984531699999934,
+        "requests": 30,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 10,
+        "seconds": 4.210911899999701,
+        "requests": 60,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 20,
+        "seconds": 8.706762900001195,
+        "requests": 120,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 1,
+        "seconds": 4.923949099998936,
+        "requests": 15,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 5,
+        "seconds": 27.089449300001434,
+        "requests": 75,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 10,
+        "seconds": 63.638589799998954,
+        "requests": 150,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 137.77596699999958,
+        "requests": 300,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      }
+    ],
+    "baseline": [
+      {
+        "workload": "interactive",
+        "clients": 1,
+        "seconds": 0.14509969999926398,
+        "requests": 2,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 5,
+        "seconds": 0.6659684999995079,
+        "requests": 10,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 1,
+        "seconds": 1.5283875999994052,
+        "requests": 5,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 5,
+        "seconds": 27.626825600000302,
+        "requests": 25,
+        "failures": 1,
+        "failure_types": {
+          "ConnectionResetError": 1
+        },
+        "failed_routes": {
+          "history": 1
+        }
+      }
+    ],
+    "fixture-bounded": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 75.93558950000079,
+        "requests": 200,
+        "failures": 37,
+        "failure_types": {
+          "ConnectionResetError": 37
+        },
+        "failed_routes": {
+          "payload": 37
+        }
+      }
+    ],
+    "fixture-chunks": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 37.99495230000139,
+        "requests": 200,
+        "failures": 8,
+        "failure_types": {
+          "ConnectionResetError": 8
+        },
+        "failed_routes": {
+          "payload": 8
+        }
+      }
+    ],
+    "fixture-halfclose": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 75.92348700000002,
+        "requests": 200,
+        "failures": 42,
+        "failure_types": {
+          "ConnectionResetError": 42
+        },
+        "failed_routes": {
+          "payload": 42
+        }
+      }
+    ],
+    "fixture-http-close": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 37.98859790000097,
+        "requests": 100,
+        "failures": 18,
+        "failure_types": {
+          "ConnectionResetError": 18
+        },
+        "failed_routes": {
+          "payload": 18
+        }
+      }
+    ],
+    "fixture-keepalive": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 0.2700836000003619,
+        "requests": 200,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      }
+    ],
+    "fixture-proactor": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 56.96217059999981,
+        "requests": 200,
+        "failures": 28,
+        "failure_types": {
+          "ConnectionResetError": 28
+        },
+        "failed_routes": {
+          "payload": 28
+        }
+      }
+    ],
+    "fixture-selector": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 56.9194940999987,
+        "requests": 200,
+        "failures": 35,
+        "failure_types": {
+          "ConnectionResetError": 35
+        },
+        "failed_routes": {
+          "payload": 35
+        }
+      }
+    ],
+    "fixture-stdlib": [
+      {
+        "workload": "bulk",
+        "clients": 20,
+        "seconds": 75.84454019999976,
+        "requests": 100,
+        "failures": 45,
+        "failure_types": {
+          "ConnectionResetError": 45
+        },
+        "failed_routes": {
+          "payload": 45
+        }
+      }
+    ],
+    "keepalive": [
+      {
+        "workload": "interactive",
+        "clients": 1,
+        "seconds": 0.14568669999971462,
+        "requests": 2,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "interactive",
+        "clients": 5,
+        "seconds": 0.6627399999997579,
+        "requests": 10,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 1,
+        "seconds": 1.6600981000010506,
+        "requests": 5,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      },
+      {
+        "workload": "bulk",
+        "clients": 5,
+        "seconds": 9.458937199999127,
+        "requests": 25,
+        "failures": 0,
+        "failure_types": {},
+        "failed_routes": {}
+      }
+    ]
+  },
+  "database_hashes": {
+    "local-data/development/analytics.sqlite": "16e93f8394182e8682a624636e1fe52c473b37dab9fc2c2d006de0f33fb492fe",
+    "local-data/task004-verified/analytics.sqlite": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a",
+    "local-data/historical-backups/task0052/analytics-legacy.sqlite": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a",
+    "documentation/task0051-remediation/evidence-run1/migrated-original.sqlite": "7c65ea5d230597d0eb2b065cf1a0ce3010bc5604efcc677916da829c8060f8c3"
+  },
+  "counts": {
+    "analytics_results": 542,
+    "analytics_runs": 545,
+    "analytics_approval_ledger": 15,
+    "analytics_component_approvals": 1585
+  },
+  "schema": 2,
+  "integrity": "ok",
+  "foreign_key_check": [],
+  "unchanged_analytics_modules": 21,
+  "physical_iphone_tested": false
+}

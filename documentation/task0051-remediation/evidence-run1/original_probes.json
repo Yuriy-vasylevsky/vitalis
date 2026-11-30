@@ -1,0 +1,75 @@
+{
+  "recurring_math": {
+    "initial_pending": 1,
+    "second_episode_triggers": [
+      "persistent_departure"
+    ],
+    "new_unresolved_events": 1,
+    "replacement_approved_without_ack": false
+  },
+  "recurring_storage": {
+    "synthetic": true,
+    "first_trigger": [
+      "persistent_departure"
+    ],
+    "second_trigger": [
+      "persistent_departure"
+    ],
+    "new_pending_events": 1,
+    "replacement_without_new_ack_accepted": false,
+    "expected": "New pending event; replacement without fresh acknowledgment must fail"
+  },
+  "source_quarantine": {
+    "valid_selected_source_value": 61.62,
+    "observed": [
+      {
+        "device": "synthetic-generator-v1 (not a physical device)",
+        "value": 61.62,
+        "reason": null
+      },
+      {
+        "device": "synthetic-other-device",
+        "value": null,
+        "reason": "duplicate_or_invalid"
+      }
+    ]
+  },
+  "activation_conflict": {
+    "synthetic": true,
+    "second_activation_conflict_rejected": "IntegrityError: conflicting or non-monotonic baseline activation",
+    "second_result_saved": false,
+    "components_without_normalized_approval": 0,
+    "approval_rows": 0,
+    "anchor_rows": 5,
+    "expected": "Reject conflicting (user, feature, stream, effective_at) activation atomically; do not silently ignore it"
+  },
+  "replace_protection": {
+    "synthetic": true,
+    "replace_rejected": "immutable analytics identity: conflicting insert or replace",
+    "original_value": 87.84367898497177,
+    "persisted_value_after_replace": 87.84367898497177,
+    "replay_returned_value": 87.84367898497177,
+    "replay_detected_disagreement": false,
+    "recursive_triggers": 1,
+    "expected": "Reject overwrite or detect stored numerical header mismatch during replay"
+  },
+  "interruption": {
+    "synthetic": true,
+    "worker_exit": 73,
+    "results_after_recovery": 1,
+    "dates_retained": [
+      [
+        "2026-08-22"
+      ]
+    ],
+    "runs_after_recovery": 1,
+    "foreign_key_check": [],
+    "integrity": "ok",
+    "scratch_file": "C:\\Users\\yuriy\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b\\GitHub\\vitalis\\documentation\\task0051-remediation\\evidence-run1\\synthetic-interruption-14eebc203a0644339be276d6700ee3e2.sqlite",
+    "expected": "Exit 73; only committed Aug 22 result/run remains; integrity ok"
+  },
+  "schedule": {
+    "rejected": true,
+    "reason": "Non-monotonic activation timeline: cancel the conflicting future schedule first"
+  }
+}

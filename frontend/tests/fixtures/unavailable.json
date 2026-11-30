@@ -1,0 +1,617 @@
+{
+  "profile": {
+    "id": "15fa6e91-a130-5af0-bd59-eb68577ec0ba",
+    "name": "Profile A",
+    "scenario": "Stable Routine",
+    "timezone": "Europe/Kyiv",
+    "units": "metric",
+    "is_synthetic": true,
+    "first_date": "2026-07-01",
+    "last_date": "2026-09-28",
+    "provenance": "synthetic"
+  },
+  "date": "2026-07-01",
+  "date_basis": "explicit",
+  "scores": {
+    "date": "2026-07-01",
+    "state": "recorded",
+    "records": [
+      {
+        "calculation_id": "6cf1d057db031f12972a5a5c95f0cc3f0fb54244bca8b4961dd96855ae86e2ac",
+        "supersedes": null,
+        "kind": "recovery",
+        "target_date": "2026-07-01",
+        "timezone": "Europe/Kyiv",
+        "epoch": "initial",
+        "algorithm_version": "vitalis-relative-wellness-0.2.0",
+        "baseline_version": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_start": "2026-06-24T21:00:00Z",
+        "observation_end": "2026-07-01T21:00:00Z",
+        "calculated_at": "2026-11-07T14:59:06.143393Z",
+        "input_as_of": "2026-10-01T00:00:00Z",
+        "status": "unavailable",
+        "value": null,
+        "variant": "core_only",
+        "reasons": [
+          "hrv:approved_baseline_unavailable",
+          "rhr:approved_baseline_unavailable",
+          "duration:approved_baseline_unavailable",
+          "regularity:approved_baseline_unavailable",
+          "insufficient_component_completeness",
+          "insufficient_total_support"
+        ],
+        "completeness": 0.0,
+        "support": 0.0,
+        "support_label": "Operational data support; not a calibrated probability",
+        "explanation": "No score: required observations, approved references or support gates are unavailable.",
+        "interpretation": "100 means no selected personal-relative penalty at full precision; it does not indicate perfect health or medical status.",
+        "components": [
+          {
+            "name": "hrv",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-30T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": "synthetic-generator-v1 (not a physical device)",
+              "measurement_method": "daily_estimate",
+              "measurement_band": "1",
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "rhr",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-30T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": "synthetic-generator-v1 (not a physical device)",
+              "measurement_method": "daily_estimate",
+              "measurement_band": "1",
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "duration",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-30T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": null,
+              "measurement_method": null,
+              "measurement_band": null,
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "regularity",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-24T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": null,
+              "measurement_method": null,
+              "measurement_band": null,
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "load",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-27T21:00:00Z",
+            "period_end": "2026-06-30T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": "synthetic-generator-v1 (not a physical device)",
+              "measurement_method": "daily_total",
+              "measurement_band": "all",
+              "epoch": "initial"
+            }
+          }
+        ],
+        "is_synthetic": true
+      },
+      {
+        "calculation_id": "2cf1dba61703112c8e8bb779f8a4a8356eb4aed60135efec136fb95fed994327",
+        "supersedes": null,
+        "kind": "vital",
+        "target_date": "2026-07-01",
+        "timezone": "Europe/Kyiv",
+        "epoch": "initial",
+        "algorithm_version": "vitalis-relative-wellness-0.2.0",
+        "baseline_version": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_start": "2026-06-24T21:00:00Z",
+        "observation_end": "2026-07-01T21:00:00Z",
+        "calculated_at": "2026-11-07T14:59:06.243519Z",
+        "input_as_of": "2026-10-01T00:00:00Z",
+        "status": "unavailable",
+        "value": null,
+        "variant": "all_components",
+        "reasons": [
+          "hrv:approved_baseline_unavailable",
+          "rhr:approved_baseline_unavailable",
+          "duration:approved_baseline_unavailable",
+          "regularity:approved_baseline_unavailable",
+          "activity:approved_baseline_unavailable",
+          "insufficient_total_support"
+        ],
+        "completeness": 0.0,
+        "support": 0.0,
+        "support_label": "Operational data support; not a calibrated probability",
+        "explanation": "No score: required observations, approved references or support gates are unavailable.",
+        "interpretation": "100 means no selected personal-relative penalty at full precision; it does not indicate perfect health or medical status.",
+        "components": [
+          {
+            "name": "hrv",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-30T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": "synthetic-generator-v1 (not a physical device)",
+              "measurement_method": "daily_estimate",
+              "measurement_band": "1",
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "rhr",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-30T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": "synthetic-generator-v1 (not a physical device)",
+              "measurement_method": "daily_estimate",
+              "measurement_band": "1",
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "duration",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-30T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": null,
+              "measurement_method": null,
+              "measurement_band": null,
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "regularity",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-24T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": null,
+              "measurement_method": null,
+              "measurement_band": null,
+              "epoch": "initial"
+            }
+          },
+          {
+            "name": "activity",
+            "value": null,
+            "raw_value": null,
+            "unit": null,
+            "reason": "approved_baseline_unavailable",
+            "support": 0.0,
+            "reference": null,
+            "deviation": null,
+            "effective_weight": null,
+            "contribution": null,
+            "lost_points": null,
+            "period_start": "2026-06-30T21:00:00Z",
+            "period_end": "2026-07-01T21:00:00Z",
+            "baseline": null,
+            "provenance": {
+              "source": "synthetic",
+              "is_synthetic": true,
+              "device": "synthetic-generator-v1 (not a physical device)",
+              "measurement_method": "daily_total",
+              "measurement_band": "all",
+              "epoch": "initial"
+            }
+          }
+        ],
+        "is_synthetic": true
+      }
+    ],
+    "selected": {
+      "recovery": "6cf1d057db031f12972a5a5c95f0cc3f0fb54244bca8b4961dd96855ae86e2ac",
+      "vital": "2cf1dba61703112c8e8bb779f8a4a8356eb4aed60135efec136fb95fed994327"
+    },
+    "ambiguous": [],
+    "selection_basis": "supersedes_chain_heads"
+  },
+  "domains": {
+    "date": "2026-07-01",
+    "timezone": "Europe/Kyiv",
+    "epoch": "initial",
+    "input_as_of": "2026-10-01T00:00:00Z",
+    "state": "recorded",
+    "measurements": [
+      {
+        "id": "5cde2bca-62c0-55b6-ad8e-9105a15c6e95",
+        "metric": "resting_heart_rate",
+        "date": "2026-07-01",
+        "measured_at": "2026-07-01T04:00:00Z",
+        "value": 62.74,
+        "unit": "bpm",
+        "quality": "complete",
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_estimate",
+          "measurement_band": "1",
+          "epoch": "initial"
+        },
+        "basis": "persisted_measurement"
+      },
+      {
+        "id": "8c333cc1-a9b9-5771-a5c8-cbead839ee0e",
+        "metric": "hrv_sdnn",
+        "date": "2026-07-01",
+        "measured_at": "2026-07-01T04:00:00Z",
+        "value": null,
+        "unit": "ms",
+        "quality": "missing",
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_estimate",
+          "measurement_band": "1",
+          "epoch": "initial"
+        },
+        "basis": "persisted_measurement"
+      },
+      {
+        "id": "52e2af4c-f66d-5381-b26b-20a0dfa0c41b",
+        "metric": "active_energy",
+        "date": "2026-07-01",
+        "measured_at": "2026-07-01T21:00:00Z",
+        "value": 728.99,
+        "unit": "kcal",
+        "quality": "complete",
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_total",
+          "measurement_band": "all",
+          "epoch": "initial"
+        },
+        "basis": "persisted_measurement"
+      },
+      {
+        "id": "dceaaa34-ecaf-5858-85b1-fac0041cbe19",
+        "metric": "steps",
+        "date": "2026-07-01",
+        "measured_at": "2026-07-01T21:00:00Z",
+        "value": 9473.0,
+        "unit": "count",
+        "quality": "complete",
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_total",
+          "measurement_band": "all",
+          "epoch": "initial"
+        },
+        "basis": "persisted_measurement"
+      }
+    ],
+    "sleep": [
+      {
+        "id": "117531cb-98e5-5689-b706-910a3d6f70cf",
+        "date": "2026-07-01",
+        "start": "2026-06-30T20:31:00Z",
+        "end": "2026-07-01T04:15:00Z",
+        "total_minutes": 436.0,
+        "in_bed_minutes": 464.0,
+        "awake_minutes": 28.0,
+        "stages": {
+          "rem_minutes": 84.71,
+          "core_minutes": 289.16,
+          "deep_minutes": 62.13
+        },
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": null,
+          "measurement_method": null,
+          "measurement_band": null,
+          "epoch": "initial"
+        },
+        "basis": "persisted_session"
+      }
+    ],
+    "workouts": [
+      {
+        "id": "bf116801-88b3-5506-933c-a02c45e9fe72",
+        "date": "2026-07-01",
+        "start": "2026-07-01T14:00:00Z",
+        "end": "2026-07-01T14:40:00Z",
+        "type": "running",
+        "duration_minutes": 40.0,
+        "active_energy": 309.33,
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": null,
+          "measurement_method": null,
+          "measurement_band": null,
+          "epoch": "initial"
+        },
+        "basis": "persisted_session"
+      }
+    ],
+    "summary": {
+      "date": "2026-07-01",
+      "steps": 9473,
+      "active_energy": 728.99,
+      "workout_minutes": 40.0,
+      "basis": "persisted_fixture_summary",
+      "source": "synthetic"
+    },
+    "components": [
+      {
+        "name": "hrv",
+        "value": null,
+        "raw_value": null,
+        "unit": null,
+        "reason": "approved_baseline_unavailable",
+        "support": 0.0,
+        "reference": null,
+        "deviation": null,
+        "effective_weight": null,
+        "contribution": null,
+        "lost_points": null,
+        "period_start": "2026-06-30T21:00:00Z",
+        "period_end": "2026-07-01T21:00:00Z",
+        "baseline": null,
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_estimate",
+          "measurement_band": "1",
+          "epoch": "initial"
+        }
+      },
+      {
+        "name": "rhr",
+        "value": null,
+        "raw_value": null,
+        "unit": null,
+        "reason": "approved_baseline_unavailable",
+        "support": 0.0,
+        "reference": null,
+        "deviation": null,
+        "effective_weight": null,
+        "contribution": null,
+        "lost_points": null,
+        "period_start": "2026-06-30T21:00:00Z",
+        "period_end": "2026-07-01T21:00:00Z",
+        "baseline": null,
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_estimate",
+          "measurement_band": "1",
+          "epoch": "initial"
+        }
+      },
+      {
+        "name": "duration",
+        "value": null,
+        "raw_value": null,
+        "unit": null,
+        "reason": "approved_baseline_unavailable",
+        "support": 0.0,
+        "reference": null,
+        "deviation": null,
+        "effective_weight": null,
+        "contribution": null,
+        "lost_points": null,
+        "period_start": "2026-06-30T21:00:00Z",
+        "period_end": "2026-07-01T21:00:00Z",
+        "baseline": null,
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": null,
+          "measurement_method": null,
+          "measurement_band": null,
+          "epoch": "initial"
+        }
+      },
+      {
+        "name": "regularity",
+        "value": null,
+        "raw_value": null,
+        "unit": null,
+        "reason": "approved_baseline_unavailable",
+        "support": 0.0,
+        "reference": null,
+        "deviation": null,
+        "effective_weight": null,
+        "contribution": null,
+        "lost_points": null,
+        "period_start": "2026-06-24T21:00:00Z",
+        "period_end": "2026-07-01T21:00:00Z",
+        "baseline": null,
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": null,
+          "measurement_method": null,
+          "measurement_band": null,
+          "epoch": "initial"
+        }
+      },
+      {
+        "name": "load",
+        "value": null,
+        "raw_value": null,
+        "unit": null,
+        "reason": "approved_baseline_unavailable",
+        "support": 0.0,
+        "reference": null,
+        "deviation": null,
+        "effective_weight": null,
+        "contribution": null,
+        "lost_points": null,
+        "period_start": "2026-06-27T21:00:00Z",
+        "period_end": "2026-06-30T21:00:00Z",
+        "baseline": null,
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_total",
+          "measurement_band": "all",
+          "epoch": "initial"
+        }
+      },
+      {
+        "name": "activity",
+        "value": null,
+        "raw_value": null,
+        "unit": null,
+        "reason": "approved_baseline_unavailable",
+        "support": 0.0,
+        "reference": null,
+        "deviation": null,
+        "effective_weight": null,
+        "contribution": null,
+        "lost_points": null,
+        "period_start": "2026-06-30T21:00:00Z",
+        "period_end": "2026-07-01T21:00:00Z",
+        "baseline": null,
+        "provenance": {
+          "source": "synthetic",
+          "is_synthetic": true,
+          "device": "synthetic-generator-v1 (not a physical device)",
+          "measurement_method": "daily_total",
+          "measurement_band": "all",
+          "epoch": "initial"
+        }
+      }
+    ],
+    "calculation_ids": [
+      "6cf1d057db031f12972a5a5c95f0cc3f0fb54244bca8b4961dd96855ae86e2ac",
+      "2cf1dba61703112c8e8bb779f8a4a8356eb4aed60135efec136fb95fed994327"
+    ]
+  }
+}

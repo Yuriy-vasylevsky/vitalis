@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.0",
+  "generator_version": "synthetic-v1",
+  "synthetic": true,
+  "source": "synthetic",
+  "seed": 20261107,
+  "start_date": "2026-07-01",
+  "end_date": "2026-09-28",
+  "days_per_profile": 90,
+  "date_basis": "profile local calendar date; sleep assigned to wake date",
+  "units": {
+    "heart_rate": "bpm",
+    "resting_heart_rate": "bpm",
+    "hrv_sdnn": "ms",
+    "respiratory_rate": "breaths/min",
+    "oxygen_saturation": "%",
+    "wrist_temperature": "degC",
+    "steps": "count",
+    "active_energy": "kcal",
+    "basal_energy": "kcal",
+    "vo2_max": "mL/kg/min",
+    "walking_heart_rate_average": "bpm",
+    "cardio_recovery": "bpm"
+  },
+  "summary_units": {
+    "heart_rates": "bpm",
+    "average_hrv": "ms",
+    "sleep_duration": "minutes",
+    "steps": "count",
+    "active_energy": "kcal",
+    "workout_duration": "minutes",
+    "data_completeness": "fraction of 9 planned core slots"
+  },
+  "profiles": {
+    "profile_a": "stable routine",
+    "profile_b": "sleep disruption",
+    "profile_c": "high activity"
+  },
+  "method": "Per-profile seeded Python Random, UUID5 IDs, fixed dates, bounded Gaussian noise; shared sleep deficit and lagged workout load with independent noise. Summaries reconcile actual exported observations, not hidden latent values.",
+  "missing_data": {
+    "profile_a": {
+      "explicit_null_metrics": 12,
+      "absent_sleep_sessions": 4,
+      "partial_sleep_sessions": 12,
+      "absent_hrv_days": 11
+    },
+    "profile_b": {
+      "explicit_null_metrics": 12,
+      "absent_sleep_sessions": 4,
+      "partial_sleep_sessions": 12,
+      "absent_hrv_days": 9
+    },
+    "profile_c": {
+      "explicit_null_metrics": 12,
+      "absent_sleep_sessions": 4,
+      "partial_sleep_sessions": 12,
+      "absent_hrv_days": 12
+    }
+  },
+  "record_counts": {
+    "profile_a": {
+      "user": 1,
+      "health_metrics": 1055,
+      "sleep_sessions": 86,
+      "workouts": 39,
+      "daily_summaries": 90,
+      "lifestyle_logs": 239
+    },
+    "profile_b": {
+      "user": 1,
+      "health_metrics": 1049,
+      "sleep_sessions": 86,
+      "workouts": 29,
+      "daily_summaries": 90,
+      "lifestyle_logs": 251
+    },
+    "profile_c": {
+      "user": 1,
+      "health_metrics": 1090,
+      "sleep_sessions": 86,
+      "workouts": 74,
+      "daily_summaries": 90,
+      "lifestyle_logs": 237
+    }
+  },
+  "summary_algorithm": "fixture-summary-v1; arithmetic sample mean HR; no interpolation; totals read once; sleep on wake date; workouts by start date; 9 core slots = 4 HR + RHR + HRV + steps + active energy + known sleep duration",
+  "limitations": [
+    "Fictional engineering scenarios, not diagnoses or medical reference ranges.",
+    "No actual Apple Watch, HealthKit, or personal data.",
+    "Sparse HR sampling is not a continuous daily physiological average.",
+    "Daily energy includes workouts and must not be added to workout energy.",
+    "Zero workout duration means the fictional schedule has no workout; real-world completeness cannot be inferred.",
+    "No baseline calculation, AI, Recovery Score, or clinical validity.",
+    "Reproducibility is scoped to generator version and pinned Python/tzdata environment; no wall-clock timestamps."
+  ],
+  "file_sha256": {
+    "profile_a/user.json": "293ceb5d8878d6dd35cae3d09328c707bd6b186bc333df111e1d5a4854cd2307",
+    "profile_a/health_metrics.json": "dd433d9b1c73cdc95d91bec47a089b61b7e1941f345c4fe2078514e64a705b7c",
+    "profile_a/sleep_sessions.json": "6e5367e5fbaccf07e3f8c0a8d6b8a062ec93c5cc6fba07a6161b4cda8834e7f3",
+    "profile_a/workouts.json": "b1854aeb2c034548d004e7a4f3732c93b6a47e44f84ee7685cb5eab4886954ae",
+    "profile_a/daily_summaries.json": "19b1f1df7b59a76935fbb26cbb59dddefc45dcfd0a1b13568a7a4e0089ab7228",
+    "profile_a/lifestyle_logs.json": "2ca354ac577eded89798a653383009bb03fe8a8c693f8b9c3f1dd38e8c73d082",
+    "profile_b/user.json": "57d094e1891607b5a01de87ca9698d23bd4bab5821214aea22e49f0c228303e5",
+    "profile_b/health_metrics.json": "3bcbddaa2956d2f659271aa61e33f350286fc7f5c919109d49a75d3d1ac62997",
+    "profile_b/sleep_sessions.json": "47113fd4b76dbdd78788c0fe51f6a6bb140074897531afd551811efd2baa2d55",
+    "profile_b/workouts.json": "984a1b36daaa7bfab10de30e6426d488673c2b7f06f97d435718378f2e133a4e",
+    "profile_b/daily_summaries.json": "be17e4970ab285c3836fed16cd233c018a7573ce7e8092f995247294cd31858a",
+    "profile_b/lifestyle_logs.json": "38841569ac8746f84000153477b2407d787f960cf760352907bdee2d0607ac6e",
+    "profile_c/user.json": "93bb44ca142cb3c2840841017462f770a4f458f0facbc1a8929713fd94eb42c8",
+    "profile_c/health_metrics.json": "b73ecebba64f941deae204fdc46ffdb3cd22b98b1806186d6315b36fcfa49cd0",
+    "profile_c/sleep_sessions.json": "23c1d5921f66ef4a80529db20cc9166adf3adcbed45971bcd05f464efc7a5d85",
+    "profile_c/workouts.json": "2dbd8193362c3ecfaae1be1a3cc455ecf3280326da2f5d3f6af3b5b777d320cc",
+    "profile_c/daily_summaries.json": "fcac1029c8e0f11e5a07bf045e74365b0d2b5997fabaa88981dd4f27b6f35347",
+    "profile_c/lifestyle_logs.json": "3d4aab166e8ff93696b647fceb75d72174eb2ef691bb0847c2fd16da44105efc"
+  }
+}

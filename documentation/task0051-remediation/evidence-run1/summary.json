@@ -1,0 +1,30 @@
+{
+  "synthetic_only": true,
+  "parameters_hash": "e3ec7ddfc944d806b7c8408135c0d8b52455cad4ce6a4e0cb8947d90995f025c",
+  "original_probes": "PASS",
+  "golden_checks_passed": 34,
+  "oracle_rows": 540,
+  "oracle_mismatches": 0,
+  "historical": {
+    "results_replayed": 541,
+    "original_sha256_before": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a",
+    "original_sha256_after": "4b730f50872571abedb2748e7cfc4f6acfb30318a81b1c5b95977867b515d67a",
+    "legacy_tables_unchanged": [
+      "analytics_snapshots",
+      "analytics_members",
+      "analytics_algorithms",
+      "analytics_anchors",
+      "analytics_approvals",
+      "analytics_reviews",
+      "analytics_results",
+      "analytics_components",
+      "analytics_input_links",
+      "analytics_runs"
+    ],
+    "schema_version": 2,
+    "integrity": "ok",
+    "foreign_key_check": [],
+    "migration_and_replay_seconds": 550.4762571000001,
+    "migrated_copy": "C:\\Users\\yuriy\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b\\GitHub\\vitalis\\documentation\\task0051-remediation\\evidence-run1\\migrated-original.sqlite"
+  }
+}

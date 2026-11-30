@@ -1,0 +1,1 @@
+"""Fictional regression fixtures only."""

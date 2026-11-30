@@ -1,0 +1,17 @@
+INFO:     Started server process [10216]
+INFO:     Waiting for application startup.
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\yuriy\OneDrive\Документы\GitHub\vitalis\backend\.venv\Lib\site-packages\starlette\routing.py", line 692, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\yuriy\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\VITALIS\backend\app\main.py", line 10, in lifespan
+    app.state.analytics_store=open_configured_store()
+                              ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projects\VITALIS\backend\app\core\analytics_startup.py", line 21, in open_configured_store
+    raise MigrationRequiredError('Startup requires analytics schema 2; explicitly migrate a separate copy. Original history must not be migrated in place.')
+app.analytics.storage_integrity.MigrationRequiredError: Startup requires analytics schema 2; explicitly migrate a separate copy. Original history must not be migrated in place.
+
+ERROR:    Application startup failed. Exiting.

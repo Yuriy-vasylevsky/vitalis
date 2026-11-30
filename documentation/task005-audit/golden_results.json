@@ -1,0 +1,244 @@
+{
+  "checks": [
+    {
+      "name": "raw median independently known",
+      "synthetic": true,
+      "passed": true,
+      "actual": 14.0,
+      "expected": "14"
+    },
+    {
+      "name": "raw MAD independently known",
+      "synthetic": true,
+      "passed": true,
+      "actual": 2.0,
+      "expected": "2"
+    },
+    {
+      "name": "robust scale independently known",
+      "synthetic": true,
+      "passed": true,
+      "actual": 2.965204437011204,
+      "expected": "2.965204437011204"
+    },
+    {
+      "name": "standardized deviation independently known",
+      "synthetic": true,
+      "passed": true,
+      "actual": 0.6744897501960817,
+      "expected": "0.674489750196081679760012817241028840533746817967094489630799"
+    },
+    {
+      "name": "HRV center ln40",
+      "synthetic": true,
+      "passed": true,
+      "actual": 3.6888794541139363,
+      "expected": "3.68887945411393630285245569760071734375210175734928348427469"
+    },
+    {
+      "name": "HRV MAD ln2 robust scale",
+      "synthetic": true,
+      "passed": true,
+      "actual": 1.0276615476490782,
+      "expected": "1.02766154764907799848615409902670936913786147983392146973829"
+    },
+    {
+      "name": "HRV relative doubling standardized",
+      "synthetic": true,
+      "passed": true,
+      "actual": 0.6744897501960812,
+      "expected": "0.674489750196081679760012817241028840533746817967094489630799"
+    },
+    {
+      "name": "component penalty -1",
+      "synthetic": true,
+      "passed": true,
+      "actual": 0.0,
+      "expected": "0"
+    },
+    {
+      "name": "component penalty 0",
+      "synthetic": true,
+      "passed": true,
+      "actual": 0.0,
+      "expected": "0"
+    },
+    {
+      "name": "component penalty 1",
+      "synthetic": true,
+      "passed": true,
+      "actual": 33.333333333333336,
+      "expected": "100/3"
+    },
+    {
+      "name": "component penalty 3",
+      "synthetic": true,
+      "passed": true,
+      "actual": 100.0,
+      "expected": "100"
+    },
+    {
+      "name": "component penalty 4",
+      "synthetic": true,
+      "passed": true,
+      "actual": 100.0,
+      "expected": "100"
+    },
+    {
+      "name": "Recovery full exact rational",
+      "synthetic": true,
+      "passed": true,
+      "actual": 73.60000000000001,
+      "expected": "368/5"
+    },
+    {
+      "name": "Recovery core exact rational",
+      "synthetic": true,
+      "passed": true,
+      "actual": 76.22222222222223,
+      "expected": "686/9"
+    },
+    {
+      "name": "core support not renormalized",
+      "synthetic": true,
+      "passed": true,
+      "actual": 0.7200000000000001,
+      "expected": "18/25"
+    },
+    {
+      "name": "VITAL exact rational",
+      "synthetic": true,
+      "passed": true,
+      "actual": 71.60000000000001,
+      "expected": "358/5"
+    },
+    {
+      "name": "mandatory missing hrv",
+      "synthetic": true,
+      "passed": true,
+      "actual": null,
+      "expected": "None"
+    },
+    {
+      "name": "mandatory missing rhr",
+      "synthetic": true,
+      "passed": true,
+      "actual": null,
+      "expected": "None"
+    },
+    {
+      "name": "mandatory missing duration",
+      "synthetic": true,
+      "passed": true,
+      "actual": null,
+      "expected": "None"
+    },
+    {
+      "name": "mandatory missing regularity",
+      "synthetic": true,
+      "passed": true,
+      "actual": null,
+      "expected": "None"
+    },
+    {
+      "name": "missing current HRV withholds both",
+      "synthetic": true,
+      "passed": true,
+      "actual": true,
+      "expected": "True"
+    },
+    {
+      "name": "missing current RHR withholds both",
+      "synthetic": true,
+      "passed": true,
+      "actual": true,
+      "expected": "True"
+    },
+    {
+      "name": "unknown total sleep withholds both",
+      "synthetic": true,
+      "passed": true,
+      "actual": true,
+      "expected": "True"
+    },
+    {
+      "name": "missing regularity withholds both",
+      "synthetic": true,
+      "passed": true,
+      "actual": true,
+      "expected": "True"
+    },
+    {
+      "name": "missing current steps withholds VITAL",
+      "synthetic": true,
+      "passed": true,
+      "actual": null,
+      "expected": "None"
+    },
+    {
+      "name": "missing current steps does not fabricate lag gap",
+      "synthetic": true,
+      "passed": true,
+      "actual": 87.84367898497177,
+      "expected": "87.84367898497177"
+    },
+    {
+      "name": "missing lag produces core-only Recovery",
+      "synthetic": true,
+      "passed": true,
+      "actual": "core_only",
+      "expected": "core_only"
+    },
+    {
+      "name": "missing lag preserves independent current VITAL",
+      "synthetic": true,
+      "passed": true,
+      "actual": 86.44159005543031,
+      "expected": "86.44159005543031"
+    },
+    {
+      "name": "missing stages preserves known-duration Recovery",
+      "synthetic": true,
+      "passed": true,
+      "actual": 87.84367898497177,
+      "expected": "87.84367898497177"
+    },
+    {
+      "name": "missing stages preserves VITAL",
+      "synthetic": true,
+      "passed": true,
+      "actual": 86.44159005543031,
+      "expected": "86.44159005543031"
+    },
+    {
+      "name": "outlier remains present and flagged",
+      "synthetic": true,
+      "passed": true,
+      "actual": true,
+      "expected": "True"
+    },
+    {
+      "name": "timezone transition cannot reuse reference",
+      "synthetic": true,
+      "passed": true,
+      "actual": null,
+      "expected": "None"
+    },
+    {
+      "name": "spring New York day 23h",
+      "synthetic": true,
+      "passed": true,
+      "actual": 23.0,
+      "expected": "23"
+    },
+    {
+      "name": "fall New York day 25h",
+      "synthetic": true,
+      "passed": true,
+      "actual": 25.0,
+      "expected": "25"
+    }
+  ],
+  "passed": 34,
+  "failed": 0
+}

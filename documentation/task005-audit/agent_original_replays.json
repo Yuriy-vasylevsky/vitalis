@@ -1,0 +1,13 @@
+{
+  "original_hash_unchanged": true,
+  "replays_passed": 9,
+  "copy": "documentation\\task005-audit\\synthetic-original-copy-5b016c7755584563af18f8d509ee4aec.sqlite",
+  "foreign_key_check": [],
+  "integrity": "ok",
+  "calculations": 541,
+  "algorithm_versions": [
+    [
+      "vitalis-relative-wellness-0.2.0"
+    ]
+  ]
+}

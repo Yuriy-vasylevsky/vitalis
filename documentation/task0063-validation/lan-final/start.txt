@@ -1,0 +1,5 @@
+READY: http://192.168.1.101:3000
+Connect iPhone to the same trusted private Wi-Fi and open this URL in Safari.
+Backend stays on 127.0.0.1; only the frontend proxy is reachable on the selected interface.
+No firewall or PowerShell policy changes were made. Do not enable router port forwarding.
+Stop: & 'C:\Projects\VITALIS\scripts/stop-iphone-test.ps1'

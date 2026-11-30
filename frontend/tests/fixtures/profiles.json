@@ -1,0 +1,38 @@
+{
+  "profiles": [
+    {
+      "id": "15fa6e91-a130-5af0-bd59-eb68577ec0ba",
+      "name": "Profile A",
+      "scenario": "Stable Routine",
+      "timezone": "Europe/Kyiv",
+      "units": "metric",
+      "is_synthetic": true,
+      "first_date": "2026-07-01",
+      "last_date": "2026-09-28",
+      "provenance": "synthetic"
+    },
+    {
+      "id": "4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd",
+      "name": "Profile B",
+      "scenario": "Sleep Disruption",
+      "timezone": "America/New_York",
+      "units": "metric",
+      "is_synthetic": true,
+      "first_date": "2026-07-01",
+      "last_date": "2026-09-28",
+      "provenance": "synthetic"
+    },
+    {
+      "id": "934b263a-b9fa-53ff-90e6-5fb490d926dd",
+      "name": "Profile C",
+      "scenario": "High Activity",
+      "timezone": "Europe/London",
+      "units": "metric",
+      "is_synthetic": true,
+      "first_date": "2026-07-01",
+      "last_date": "2026-09-28",
+      "provenance": "synthetic"
+    }
+  ],
+  "mode": "synthetic-development"
+}

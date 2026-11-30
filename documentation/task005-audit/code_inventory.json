@@ -1,0 +1,371 @@
+[
+  {
+    "path": "backend/app/analytics/activity_engine.py",
+    "functions": [
+      "activity_component",
+      "recent_activity_component"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/aggregation.py",
+    "functions": [
+      "aggregate",
+      "blocked",
+      "emit"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/baseline_engine.py",
+    "functions": [
+      "transform",
+      "inverse",
+      "circular_distance",
+      "reference_dates",
+      "build_baseline",
+      "deviation",
+      "__init__",
+      "approve",
+      "select",
+      "propose_due",
+      "reference_changes",
+      "monitor",
+      "disposition",
+      "invalidate",
+      "change"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/cardiovascular_engine.py",
+    "functions": [
+      "rhr_component",
+      "analyze_cardiovascular",
+      "describe_recorded_metric"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/common.py",
+    "functions": [
+      "clip",
+      "penalty",
+      "selected_days",
+      "scalar_component",
+      "trend"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/confidence_engine.py",
+    "functions": [
+      "component_support",
+      "score_support"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/data_quality.py",
+    "functions": [
+      "aware",
+      "midnight",
+      "metric_day",
+      "event_day",
+      "stream_key",
+      "provenance",
+      "quality",
+      "is_outlier",
+      "validate_inputs",
+      "completeness"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/engine.py",
+    "functions": [
+      "__init__",
+      "configure_streams",
+      "calculate",
+      "review_day"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/explanations.py",
+    "functions": [
+      "rounded",
+      "explain"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/hrv_engine.py",
+    "functions": [
+      "hrv_component",
+      "analyze_hrv"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/persistence.py",
+    "functions": [
+      "restore_baseline",
+      "book_payload",
+      "restore_book",
+      "code_bundle",
+      "__init__",
+      "close",
+      "_snapshot",
+      "save_snapshot",
+      "save",
+      "_save",
+      "replay"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/recovery_engine.py",
+    "functions": [
+      "recovery_score"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/sleep_engine.py",
+    "functions": [
+      "duration_component",
+      "regularity_component",
+      "describe_sleep",
+      "analyze_sleep",
+      "timing_change"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/types.py",
+    "functions": [
+      "__post_init__",
+      "series",
+      "streams",
+      "count",
+      "coverage",
+      "score_ready",
+      "__post_init__",
+      "available",
+      "status"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/validation.py",
+    "functions": [
+      "load_profile",
+      "validate_profiles",
+      "main"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/versioning.py",
+    "functions": [
+      "plain",
+      "canonical",
+      "fingerprint",
+      "snapshot",
+      "runtime_manifest"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/vital_score_engine.py",
+    "functions": [
+      "vital_score"
+    ]
+  },
+  {
+    "path": "backend/app/analytics/__init__.py",
+    "functions": []
+  },
+  {
+    "path": "backend/tests/analytics_helpers.py",
+    "functions": [
+      "approved_synthetic"
+    ]
+  },
+  {
+    "path": "backend/tests/conftest.py",
+    "functions": [
+      "datasets",
+      "metric",
+      "sleep",
+      "workout"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_activity_engine.py",
+    "functions": [
+      "test_symmetric_adherence_and_unknown_routine",
+      "test_lag_requires_all_three_dates"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_aggregation.py",
+    "functions": [
+      "test_daily_totals_missing_sleep_and_no_energy_double_count",
+      "test_duplicate_slice_does_not_become_average"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_baseline_engine.py",
+    "functions": [
+      "synthetic_view",
+      "test_math_mad_and_minimum_dates",
+      "test_explicit_approval_and_expiry",
+      "test_persistent_adverse_shift_and_seven_valid_dates",
+      "test_dst_reference_windows_and_circle"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_cardiovascular_engine.py",
+    "functions": [
+      "test_rhr_outlier_retained_and_recovery_exclusion"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_common.py",
+    "functions": [
+      "test_penalty_mapping_arithmetic",
+      "test_package_import_has_no_sqlite_side_effect",
+      "forbidden"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_confidence_engine.py",
+    "functions": [
+      "test_support_distinct_from_score_and_missing_denominator"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_data_quality.py",
+    "functions": [
+      "test_synthetic_input_revalidation_and_duplicates",
+      "test_freshness_and_naive_time",
+      "test_cross_user_data_rejected"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_edge_cases.py",
+    "functions": [
+      "test_exact_distinct_valid_date_thresholds",
+      "test_expiry_exact_boundary_in_seconds",
+      "test_duplicate_daily_dates_cannot_inflate_baseline",
+      "test_finite_inputs_with_overflowed_derived_statistic_never_activate",
+      "test_review_cadence_counts_valid_dates_not_calendar_dates",
+      "test_explicit_replacement_and_append_only_review_resolution",
+      "test_five_of_seven_and_slow_shift_monitoring",
+      "test_no_future_approval_or_implicit_epoch_change",
+      "test_fall_dst_has_six_whole_dates_and_no_fake_seventh",
+      "test_incompatible_devices_never_pool_or_backfill",
+      "test_overnight_workout_duplicate_is_quarantined_on_start_date",
+      "test_missing_all_stages_preserves_total_duration",
+      "test_full_composite_support_boundaries",
+      "test_optional_loss_may_raise_score_but_not_evidence",
+      "test_hrv_direction_and_saturation"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_explanations.py",
+    "functions": [
+      "test_traceable_contributions_and_nonmedical_wording"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_hrv_engine.py",
+    "functions": [
+      "test_hrv_log_formula_and_missing_current"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_integration.py",
+    "functions": [
+      "test_synthetic_profiles_have_real_availability_and_replay",
+      "test_daily_review_creates_candidates_but_keeps_explicit_anchors",
+      "test_cardio_recovery_is_numerically_inert_and_future_day_is_unavailable"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_persistence.py",
+    "functions": [
+      "synthetic_engine",
+      "test_local_persistence_replay_idempotence_and_immutable_history",
+      "test_transaction_rollback_and_cross_user_reference",
+      "test_midtransaction_failure_has_no_partial_results_or_snapshots",
+      "test_corrected_current_input_creates_revision_and_original_replays",
+      "test_archived_runtime_required_and_algorithm_manifest_conflicts",
+      "test_duplicate_quarantine_result_is_persistable_and_replayable",
+      "test_correction_inside_approved_reference_requires_review"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_recovery_engine.py",
+    "functions": [
+      "test_full_core_arithmetic_and_nominal_support"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_sleep_engine.py",
+    "functions": [
+      "test_sleep_zero_not_missing_and_circular_regularity",
+      "test_no_approved_sleep_reference_is_unavailable",
+      "test_monthly_timing_comparison_respects_circle_and_nonoverlap"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_versioning.py",
+    "functions": [
+      "test_snapshot_order_and_values"
+    ]
+  },
+  {
+    "path": "backend/tests/test_analytics_vital_score_engine.py",
+    "functions": [
+      "test_vital_weights_no_recovery_reuse_and_support_gate"
+    ]
+  },
+  {
+    "path": "backend/tests/test_schemas.py",
+    "functions": [
+      "test_valid_metric_and_optional_sensitive_profile",
+      "test_invalid_heart_rate",
+      "test_null_and_zero_are_distinct",
+      "test_invalid_metric_contract",
+      "test_invalid_timestamp",
+      "test_offset_normalizes_to_utc",
+      "test_metric_physical_constraints_and_grain",
+      "test_invalid_sleep",
+      "test_incomplete_sleep_is_valid",
+      "test_partial_sleep_known_stages_and_awake_cannot_exceed_bed",
+      "test_invalid_workout",
+      "test_workout_missing_sensor_values",
+      "test_invalid_profile",
+      "test_summary_validation",
+      "baseline_data",
+      "insight_data",
+      "test_baseline_contract",
+      "test_step_baseline_can_be_fractional",
+      "test_insight_facts_and_hypotheses_are_separate",
+      "test_lifestyle_validation",
+      "test_duplicates_ids_and_conflicting_values",
+      "test_duplicate_equivalent_timezone",
+      "test_orphans_and_cross_user_evidence"
+    ]
+  },
+  {
+    "path": "backend/tests/test_storage.py",
+    "functions": [
+      "test_sqlite_all_entities_and_normalized_evidence",
+      "test_database_foreign_keys",
+      "test_database_duplicate_rejected_across_transactions",
+      "test_naive_storage_timestamp_rejected"
+    ]
+  },
+  {
+    "path": "backend/tests/test_synthetic.py",
+    "functions": [
+      "test_three_profiles_and_90_calendar_days",
+      "test_missingness_and_frequencies",
+      "test_independently_reconcile_all_summaries",
+      "test_scenario_signals_are_not_diagnoses",
+      "test_reproducible_and_seed_sensitive",
+      "test_file_bytes_reproducible_and_protected",
+      "test_committed_dataset_contract_and_hashes",
+      "test_daylight_saving_boundaries",
+      "test_invalid_generation_length"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+# JavaScript
+node_modules/
+.npm-cache/
+*.tsbuildinfo
+.next/
+.next-tests/
+out/
+coverage/
+playwright-report/
+test-results/
+# Secrets and local health data
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+local-data/
+# Personal preview metadata is private too; do not commit the owner's report.
+documentation/TASK_007_1A_PERSONAL_IMPORT_PREVIEW.md
+documentation/TASK_007_1B_PERSONAL_DATABASE_REPORT.md
+documentation/TASK_007_2_DATA_QUALITY_REPORT.md
+# Local tools
+*.log
+.DS_Store
+Thumbs.db

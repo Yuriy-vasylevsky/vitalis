@@ -1,0 +1,13 @@
+{
+  "source": "synthetic",
+  "is_synthetic": true,
+  "user_id": "15fa6e91-a130-5af0-bd59-eb68577ec0ba",
+  "date_of_birth": null,
+  "biological_sex": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "timezone": "Europe/Kyiv",
+  "preferred_units": "metric",
+  "created_at": "2026-06-29T21:00:00Z",
+  "updated_at": "2026-06-29T21:00:00Z"
+}

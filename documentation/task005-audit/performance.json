@@ -1,0 +1,146 @@
+[
+  {
+    "days": 90,
+    "profile": "profile_a",
+    "synthetic": true,
+    "generation_all_three_seconds": 0.06761840000012853,
+    "prepare_seconds": 0.13397140000006402,
+    "calculate_all_dates_seconds": 0.2472907999999734,
+    "review_all_dates_seconds": 0.11757039999997687,
+    "score_attempts": 180,
+    "available": {
+      "recovery": 38,
+      "vital": 37
+    },
+    "candidate_count": 34,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 90,
+    "profile": "profile_b",
+    "synthetic": true,
+    "generation_all_three_seconds": 0.06761840000012853,
+    "prepare_seconds": 0.13312700000005862,
+    "calculate_all_dates_seconds": 0.2535926999998992,
+    "review_all_dates_seconds": 0.1180595999999241,
+    "score_attempts": 180,
+    "available": {
+      "recovery": 33,
+      "vital": 32
+    },
+    "candidate_count": 34,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 90,
+    "profile": "profile_c",
+    "synthetic": true,
+    "generation_all_three_seconds": 0.06761840000012853,
+    "prepare_seconds": 0.15031240000007529,
+    "calculate_all_dates_seconds": 0.2479468999999881,
+    "review_all_dates_seconds": 0.12039779999986422,
+    "score_attempts": 180,
+    "available": {
+      "recovery": 36,
+      "vital": 36
+    },
+    "candidate_count": 34,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 365,
+    "profile": "profile_a",
+    "synthetic": true,
+    "generation_all_three_seconds": 0.3215400999999929,
+    "prepare_seconds": 0.561463300000014,
+    "calculate_all_dates_seconds": 0.6723127000000204,
+    "review_all_dates_seconds": 2.2366649000000507,
+    "score_attempts": 730,
+    "available": {
+      "recovery": 39,
+      "vital": 38
+    },
+    "candidate_count": 219,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 365,
+    "profile": "profile_b",
+    "synthetic": true,
+    "generation_all_three_seconds": 0.3215400999999929,
+    "prepare_seconds": 0.5948430000000826,
+    "calculate_all_dates_seconds": 0.6812442000000374,
+    "review_all_dates_seconds": 2.2463936999999987,
+    "score_attempts": 730,
+    "available": {
+      "recovery": 34,
+      "vital": 33
+    },
+    "candidate_count": 219,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 365,
+    "profile": "profile_c",
+    "synthetic": true,
+    "generation_all_three_seconds": 0.3215400999999929,
+    "prepare_seconds": 0.5965903000001163,
+    "calculate_all_dates_seconds": 0.7464121000000432,
+    "review_all_dates_seconds": 2.2694086999999854,
+    "score_attempts": 730,
+    "available": {
+      "recovery": 37,
+      "vital": 37
+    },
+    "candidate_count": 218,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 1000,
+    "profile": "profile_a",
+    "synthetic": true,
+    "generation_all_three_seconds": 1.1897978999998031,
+    "prepare_seconds": 2.3583342999997967,
+    "calculate_all_dates_seconds": 3.6291720000001533,
+    "review_all_dates_seconds": 21.632682299999942,
+    "score_attempts": 2000,
+    "available": {
+      "recovery": 39,
+      "vital": 38
+    },
+    "candidate_count": 640,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 1000,
+    "profile": "profile_b",
+    "synthetic": true,
+    "generation_all_three_seconds": 1.1897978999998031,
+    "prepare_seconds": 1.8868241999998645,
+    "calculate_all_dates_seconds": 4.614000399999895,
+    "review_all_dates_seconds": 20.0871932,
+    "score_attempts": 2000,
+    "available": {
+      "recovery": 34,
+      "vital": 33
+    },
+    "candidate_count": 642,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  },
+  {
+    "days": 1000,
+    "profile": "profile_c",
+    "synthetic": true,
+    "generation_all_three_seconds": 1.1897978999998031,
+    "prepare_seconds": 2.0581045999999787,
+    "calculate_all_dates_seconds": 3.6052895000000262,
+    "review_all_dates_seconds": 20.722139900000002,
+    "score_attempts": 2000,
+    "available": {
+      "recovery": 37,
+      "vital": 37
+    },
+    "candidate_count": 640,
+    "policy": "One explicit initial reference approval, no replacements; references expire normally. No SQLite writes."
+  }
+]

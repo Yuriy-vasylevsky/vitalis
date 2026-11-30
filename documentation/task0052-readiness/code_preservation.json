@@ -1,0 +1,28 @@
+{
+  "analytics_modules_unchanged": 21,
+  "production_file_hashes": {
+    "backend\\app\\analytics\\activity_engine.py": "f7c9df949beb6bb0d7899b66bdbdc580e9ba13e4cc1776630b5ca5fe035c825c",
+    "backend\\app\\analytics\\aggregation.py": "0ef45d8386d65e25d86e3e2935e8875207c867268918a36532709fd44973e05f",
+    "backend\\app\\analytics\\baseline_engine.py": "869af93657824768a7cda083b57504562c81389ee6c2ee413cbe904dfc521cf3",
+    "backend\\app\\analytics\\cardiovascular_engine.py": "556e5364907f5cdc8294a2d6b8738c8ddb46982b1ab3d918b114dae9bd35a60e",
+    "backend\\app\\analytics\\common.py": "a8649c41ef28a5c891c7c0ea936cd5a0211da854d5402a4d00f3dcbc980494fb",
+    "backend\\app\\analytics\\confidence_engine.py": "953ced998e3b1ea20747ef35c09d6d17cd21fb538270ad2edac7c69776ccf94f",
+    "backend\\app\\analytics\\data_quality.py": "f20e7d84d84a02bdc58e561cb480a8af38ae810e631db85506907c6fe2d39d2c",
+    "backend\\app\\analytics\\engine.py": "545729911d4add7f22add97d7d435e2272a6e3ca27c64f9d5a3a800ef057ca09",
+    "backend\\app\\analytics\\explanations.py": "0360a221b15ee173d3a1fc9f7a6dc4bf3a717141b51eea8612d4457d556ae633",
+    "backend\\app\\analytics\\historical_compatibility.py": "0ff492dc6177a3c01602e47100c2fe84822f358705097dba0bc2d6dbe0b78e93",
+    "backend\\app\\analytics\\hrv_engine.py": "3f7f6da91789212a1e0231e570cdae92344673f9c51979ad4d810593f04be528",
+    "backend\\app\\analytics\\persistence.py": "7ce4089f7746933c463ead03b7114c901fe09832b9833a9f0e9a34a9fc49e645",
+    "backend\\app\\analytics\\recovery_engine.py": "72b5241e231e44e701699d7fce7498895b2f40ee7b317b45abd43863221a4f57",
+    "backend\\app\\analytics\\replay_integrity.py": "2bf3de12e2a4a0454fbd7a3e6b2b816a5b791c9f8f10b05bb5b626c1e235237b",
+    "backend\\app\\analytics\\sleep_engine.py": "9f6b063164f595758085874f9047eda98b7048b3e1b26dc4a62b2eee710fc342",
+    "backend\\app\\analytics\\storage_integrity.py": "21ec1088574124f1c0b4cde8fb3d8e95c8ab6a216927eb22233eeaa668bc2a83",
+    "backend\\app\\analytics\\types.py": "7e2e99b24768073f83fb5227f06a6850ae589792256fad81101184d3e1a289cb",
+    "backend\\app\\analytics\\validation.py": "49def6520ccac136885fb91a9802b4c587aa3addb3f2d896a8c80e8271d2121b",
+    "backend\\app\\analytics\\versioning.py": "51705edf64e79d6c177453feefe57156c848e9d9ab296e7ae34ed503b80c808e",
+    "backend\\app\\analytics\\vital_score_engine.py": "22f5d1c0cb0ee0db8e8094f41e7da51aa83cfc16063ce7988877c64892374dfa",
+    "backend\\app\\analytics\\__init__.py": "531374fed64f25d6a97f628cb0f14111e18f0f2b092e7796010f897eaa4f8c12"
+  },
+  "protected_original_files_checked": 49,
+  "all_protected_bytes_unchanged": true
+}

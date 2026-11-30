@@ -1,0 +1,511 @@
+{
+  "http": "auto",
+  "transport": "urllib",
+  "rounds": 1,
+  "base": "http://127.0.0.1:56704",
+  "cases": [
+    {
+      "workload": "interactive",
+      "clients": 1,
+      "seconds": 0.14509969999926398,
+      "requests": 2,
+      "failures": 0,
+      "server_exit": null,
+      "rows": [
+        {
+          "path": "/api/v1/profiles",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "746",
+          "connection": "close",
+          "bytes": 746,
+          "ok": true,
+          "seconds": 0.059034399999291054
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "16584",
+          "connection": "close",
+          "bytes": 16584,
+          "ok": true,
+          "seconds": 0.08529540000017732
+        }
+      ]
+    },
+    {
+      "workload": "interactive",
+      "clients": 5,
+      "seconds": 0.6659684999995079,
+      "requests": 10,
+      "failures": 0,
+      "server_exit": null,
+      "rows": [
+        {
+          "path": "/api/v1/profiles",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "746",
+          "connection": "close",
+          "bytes": 746,
+          "ok": true,
+          "seconds": 0.26152209999963816
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "16584",
+          "connection": "close",
+          "bytes": 16584,
+          "ok": true,
+          "seconds": 0.3733517999989999
+        },
+        {
+          "path": "/api/v1/profiles",
+          "client": 1,
+          "round": 0,
+          "status": 200,
+          "content_length": "746",
+          "connection": "close",
+          "bytes": 746,
+          "ok": true,
+          "seconds": 0.26152819999879284
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/dashboard",
+          "client": 1,
+          "round": 0,
+          "status": 200,
+          "content_length": "21082",
+          "connection": "close",
+          "bytes": 21082,
+          "ok": true,
+          "seconds": 0.4026451999998244
+        },
+        {
+          "path": "/api/v1/profiles",
+          "client": 2,
+          "round": 0,
+          "status": 200,
+          "content_length": "746",
+          "connection": "close",
+          "bytes": 746,
+          "ok": true,
+          "seconds": 0.2635300999991159
+        },
+        {
+          "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/dashboard",
+          "client": 2,
+          "round": 0,
+          "status": 200,
+          "content_length": "16840",
+          "connection": "close",
+          "bytes": 16840,
+          "ok": true,
+          "seconds": 0.38451879999956873
+        },
+        {
+          "path": "/api/v1/profiles",
+          "client": 3,
+          "round": 0,
+          "status": 200,
+          "content_length": "746",
+          "connection": "close",
+          "bytes": 746,
+          "ok": true,
+          "seconds": 0.26118469999892113
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard",
+          "client": 3,
+          "round": 0,
+          "status": 200,
+          "content_length": "16584",
+          "connection": "close",
+          "bytes": 16584,
+          "ok": true,
+          "seconds": 0.3601130999995803
+        },
+        {
+          "path": "/api/v1/profiles",
+          "client": 4,
+          "round": 0,
+          "status": 200,
+          "content_length": "746",
+          "connection": "close",
+          "bytes": 746,
+          "ok": true,
+          "seconds": 0.2628210000002582
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/dashboard",
+          "client": 4,
+          "round": 0,
+          "status": 200,
+          "content_length": "21082",
+          "connection": "close",
+          "bytes": 21082,
+          "ok": true,
+          "seconds": 0.40198179999970307
+        }
+      ]
+    },
+    {
+      "workload": "bulk",
+      "clients": 1,
+      "seconds": 1.5283875999994052,
+      "requests": 5,
+      "failures": 0,
+      "server_exit": null,
+      "rows": [
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/scores",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "257681",
+          "connection": "close",
+          "bytes": 257681,
+          "ok": true,
+          "seconds": 0.2771305000005668
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/sleep",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "59151",
+          "connection": "close",
+          "bytes": 59151,
+          "ok": true,
+          "seconds": 0.34693180000067514
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/activity",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "81825",
+          "connection": "close",
+          "bytes": 81825,
+          "ok": true,
+          "seconds": 0.3578907999999501
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/heart",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "70749",
+          "connection": "close",
+          "bytes": 70749,
+          "ok": true,
+          "seconds": 0.3498060000001715
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/history",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "135335",
+          "connection": "close",
+          "bytes": 135335,
+          "ok": true,
+          "seconds": 0.196205899999768
+        }
+      ]
+    },
+    {
+      "workload": "bulk",
+      "clients": 5,
+      "seconds": 27.626825600000302,
+      "requests": 25,
+      "failures": 1,
+      "server_exit": null,
+      "rows": [
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/scores",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "257681",
+          "connection": "close",
+          "bytes": 257681,
+          "ok": true,
+          "seconds": 1.4932214000000386
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/sleep",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "59151",
+          "connection": "close",
+          "bytes": 59151,
+          "ok": true,
+          "seconds": 1.723692100000335
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/activity",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "81825",
+          "connection": "close",
+          "bytes": 81825,
+          "ok": true,
+          "seconds": 1.9309749000003649
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/heart",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "70749",
+          "connection": "close",
+          "bytes": 70749,
+          "ok": true,
+          "seconds": 2.096057300001121
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/history",
+          "client": 0,
+          "round": 0,
+          "status": 200,
+          "content_length": "135335",
+          "connection": "close",
+          "bytes": 135335,
+          "ok": true,
+          "seconds": 1.298783199999889
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/scores",
+          "client": 1,
+          "round": 0,
+          "status": 200,
+          "content_length": "262194",
+          "connection": "close",
+          "bytes": 262194,
+          "ok": true,
+          "seconds": 1.7550905000007333
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/sleep",
+          "client": 1,
+          "round": 0,
+          "status": 200,
+          "content_length": "58981",
+          "connection": "close",
+          "bytes": 58981,
+          "ok": true,
+          "seconds": 1.9436650999996345
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/activity",
+          "client": 1,
+          "round": 0,
+          "status": 200,
+          "content_length": "80289",
+          "connection": "close",
+          "bytes": 80289,
+          "ok": true,
+          "seconds": 2.0246935000013764
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/heart",
+          "client": 1,
+          "round": 0,
+          "status": 200,
+          "content_length": "68809",
+          "connection": "close",
+          "bytes": 68809,
+          "ok": true,
+          "seconds": 2.0651862000013352
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/history",
+          "client": 1,
+          "round": 0,
+          "status": 200,
+          "content_length": "134694",
+          "connection": "close",
+          "ok": false,
+          "error": "ConnectionResetError",
+          "detail": "[WinError 10054] \u0423\u0434\u0430\u043b\u0435\u043d\u043d\u044b\u0439 \u0445\u043e\u0441\u0442 \u043f\u0440\u0438\u043d\u0443\u0434\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u0440\u0430\u0437\u043e\u0440\u0432\u0430\u043b \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u0443\u044e\u0449\u0435\u0435 \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435",
+          "seconds": 19.83679579999989
+        },
+        {
+          "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/scores",
+          "client": 2,
+          "round": 0,
+          "status": 200,
+          "content_length": "259385",
+          "connection": "close",
+          "bytes": 259385,
+          "ok": true,
+          "seconds": 1.5043162000001757
+        },
+        {
+          "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/sleep",
+          "client": 2,
+          "round": 0,
+          "status": 200,
+          "content_length": "58808",
+          "connection": "close",
+          "bytes": 58808,
+          "ok": true,
+          "seconds": 1.7873715000005177
+        },
+        {
+          "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/activity",
+          "client": 2,
+          "round": 0,
+          "status": 200,
+          "content_length": "84924",
+          "connection": "close",
+          "bytes": 84924,
+          "ok": true,
+          "seconds": 1.9946194000003743
+        },
+        {
+          "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/heart",
+          "client": 2,
+          "round": 0,
+          "status": 200,
+          "content_length": "70591",
+          "connection": "close",
+          "bytes": 70591,
+          "ok": true,
+          "seconds": 1.9754735000005894
+        },
+        {
+          "path": "/api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/history",
+          "client": 2,
+          "round": 0,
+          "status": 200,
+          "content_length": "136306",
+          "connection": "close",
+          "bytes": 136306,
+          "ok": true,
+          "seconds": 1.3035978999996587
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/scores",
+          "client": 3,
+          "round": 0,
+          "status": 200,
+          "content_length": "257681",
+          "connection": "close",
+          "bytes": 257681,
+          "ok": true,
+          "seconds": 1.6685034000001906
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/sleep",
+          "client": 3,
+          "round": 0,
+          "status": 200,
+          "content_length": "59151",
+          "connection": "close",
+          "bytes": 59151,
+          "ok": true,
+          "seconds": 1.8090688000011141
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/activity",
+          "client": 3,
+          "round": 0,
+          "status": 200,
+          "content_length": "81825",
+          "connection": "close",
+          "bytes": 81825,
+          "ok": true,
+          "seconds": 2.0071392000008927
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/heart",
+          "client": 3,
+          "round": 0,
+          "status": 200,
+          "content_length": "70749",
+          "connection": "close",
+          "bytes": 70749,
+          "ok": true,
+          "seconds": 2.048632899999575
+        },
+        {
+          "path": "/api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/history",
+          "client": 3,
+          "round": 0,
+          "status": 200,
+          "content_length": "135335",
+          "connection": "close",
+          "bytes": 135335,
+          "ok": true,
+          "seconds": 1.0895642999985284
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/scores",
+          "client": 4,
+          "round": 0,
+          "status": 200,
+          "content_length": "262194",
+          "connection": "close",
+          "bytes": 262194,
+          "ok": true,
+          "seconds": 1.7706132999992406
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/sleep",
+          "client": 4,
+          "round": 0,
+          "status": 200,
+          "content_length": "58981",
+          "connection": "close",
+          "bytes": 58981,
+          "ok": true,
+          "seconds": 2.053244500000801
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/activity",
+          "client": 4,
+          "round": 0,
+          "status": 200,
+          "content_length": "80289",
+          "connection": "close",
+          "bytes": 80289,
+          "ok": true,
+          "seconds": 2.0713204000003316
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/heart",
+          "client": 4,
+          "round": 0,
+          "status": 200,
+          "content_length": "68809",
+          "connection": "close",
+          "bytes": 68809,
+          "ok": true,
+          "seconds": 2.093955800000913
+        },
+        {
+          "path": "/api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/history",
+          "client": 4,
+          "round": 0,
+          "status": 200,
+          "content_length": "134694",
+          "connection": "close",
+          "bytes": 134694,
+          "ok": true,
+          "seconds": 0.7108306999998604
+        }
+      ]
+    }
+  ]
+}

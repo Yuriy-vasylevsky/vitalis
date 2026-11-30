@@ -1,0 +1,27 @@
+{
+  "name": "vitalis-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.21.0 <25", "npm": ">=11 <12" },
+  "scripts": {
+    "dev": "node tooling/run-next.mjs dev --hostname 127.0.0.1",
+    "dev:lan": "node tooling/run-next.mjs dev",
+    "build": "node tooling/run-next.mjs build",
+    "start": "node tooling/run-next.mjs start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "next": "16.4.5", "react": "19.3.1", "react-dom": "19.3.1",
+    "recharts": "3.10.1", "lucide-react": "1.70.0"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2", "tailwindcss": "4.3.5", "@tailwindcss/postcss": "4.3.5", "postcss": "8.5.32",
+    "@types/node": "24.19.2", "@types/react": "19.3.0", "@types/react-dom": "19.3.0",
+    "vitest": "5.1.0", "vite": "8.3.6", "jsdom": "31.0.0",
+    "@testing-library/react": "16.3.3", "@testing-library/dom": "10.4.2", "@testing-library/jest-dom": "7.0.1",
+    "@playwright/test": "1.65.0"
+  }
+}

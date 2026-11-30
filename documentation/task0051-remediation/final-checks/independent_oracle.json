@@ -1,0 +1,903 @@
+{
+  "synthetic": true,
+  "rows_checked": 540,
+  "mismatches": [],
+  "max_score_error": 1.5631940186722204e-13,
+  "max_support_error": 1.1102230246251565e-16,
+  "baseline_comparisons": [
+    {
+      "profile": "profile_a",
+      "feature": "hrv_sdnn",
+      "field": "center",
+      "actual": 3.9318256327243257,
+      "expected": "3.93182563272432577164477985479565224023569357040849423903193",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "hrv_sdnn",
+      "field": "scale",
+      "actual": 0.09328372796104957,
+      "expected": "0.0932837279610498836891300877048481367817579190363785300085059",
+      "absolute_error": 3.191891195797325e-16
+    },
+    {
+      "profile": "profile_a",
+      "feature": "hrv_sdnn",
+      "field": "raw_median",
+      "actual": 50.0,
+      "expected": "50.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "hrv_sdnn",
+      "field": "raw_mad",
+      "actual": 3.259999999999998,
+      "expected": "3.26",
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "profile": "profile_a",
+      "feature": "hrv_sdnn",
+      "field": "count",
+      "actual": 21,
+      "expected": "21",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "hrv_sdnn",
+      "field": "coverage",
+      "actual": 0.75,
+      "expected": "0.75",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "hrv_sdnn",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "resting_heart_rate",
+      "field": "center",
+      "actual": 62.46,
+      "expected": "62.46",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "resting_heart_rate",
+      "field": "scale",
+      "actual": 2.172012250110707,
+      "expected": "2.172012250110706930",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "resting_heart_rate",
+      "field": "raw_median",
+      "actual": 62.46,
+      "expected": "62.46",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "resting_heart_rate",
+      "field": "raw_mad",
+      "actual": 1.4649999999999999,
+      "expected": "1.465",
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "profile": "profile_a",
+      "feature": "resting_heart_rate",
+      "field": "count",
+      "actual": 28,
+      "expected": "28",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "resting_heart_rate",
+      "field": "coverage",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "resting_heart_rate",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_duration",
+      "field": "center",
+      "actual": 440.0,
+      "expected": "440.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_duration",
+      "field": "scale",
+      "actual": 21.49773216833123,
+      "expected": "21.4977321683312290",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_duration",
+      "field": "raw_median",
+      "actual": 440.0,
+      "expected": "440.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_duration",
+      "field": "raw_mad",
+      "actual": 14.5,
+      "expected": "14.5",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_duration",
+      "field": "count",
+      "actual": 26,
+      "expected": "26",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_duration",
+      "field": "coverage",
+      "actual": 0.9285714285714286,
+      "expected": "0.928571428571428571428571428571428571428571428571428571428571",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_duration",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_timing",
+      "field": "center",
+      "actual": 8.5,
+      "expected": "8.5",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_timing",
+      "field": "scale",
+      "actual": 15,
+      "expected": "15",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_timing",
+      "field": "raw_median",
+      "actual": 186.0,
+      "expected": "186",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_timing",
+      "field": "raw_mad",
+      "actual": 5.75,
+      "expected": "5.75",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_timing",
+      "field": "count",
+      "actual": 26,
+      "expected": "26",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_timing",
+      "field": "coverage",
+      "actual": 0.9285714285714286,
+      "expected": "0.928571428571428571428571428571428571428571428571428571428571",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "sleep_timing",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "steps",
+      "field": "center",
+      "actual": 7569.0,
+      "expected": "7569.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "steps",
+      "field": "scale",
+      "actual": 1882.9048175021146,
+      "expected": "1882.9048175021145400",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "steps",
+      "field": "raw_median",
+      "actual": 7569.0,
+      "expected": "7569.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "steps",
+      "field": "raw_mad",
+      "actual": 1270.0,
+      "expected": "1270.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "steps",
+      "field": "count",
+      "actual": 27,
+      "expected": "27",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "steps",
+      "field": "coverage",
+      "actual": 0.9642857142857143,
+      "expected": "0.964285714285714285714285714285714285714285714285714285714286",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_a",
+      "feature": "steps",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "hrv_sdnn",
+      "field": "center",
+      "actual": 3.798273845643906,
+      "expected": "3.79827384564390604351662601327661410492837074539367792091936",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "hrv_sdnn",
+      "field": "scale",
+      "actual": 0.16482030138453027,
+      "expected": "0.164820301384530106904044818053085644590940605291952188569107",
+      "absolute_error": 1.6653345369377348e-16
+    },
+    {
+      "profile": "profile_b",
+      "feature": "hrv_sdnn",
+      "field": "raw_median",
+      "actual": 43.625,
+      "expected": "43.625",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "hrv_sdnn",
+      "field": "raw_mad",
+      "actual": 4.955000000000002,
+      "expected": "4.955",
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "profile": "profile_b",
+      "feature": "hrv_sdnn",
+      "field": "count",
+      "actual": 26,
+      "expected": "26",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "hrv_sdnn",
+      "field": "coverage",
+      "actual": 0.9285714285714286,
+      "expected": "0.928571428571428571428571428571428571428571428571428571428571",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "hrv_sdnn",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "resting_heart_rate",
+      "field": "center",
+      "actual": 64.195,
+      "expected": "64.195",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "resting_heart_rate",
+      "field": "scale",
+      "actual": 2.601966893477346,
+      "expected": "2.601966893477331510",
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "profile": "profile_b",
+      "feature": "resting_heart_rate",
+      "field": "raw_median",
+      "actual": 64.195,
+      "expected": "64.195",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "resting_heart_rate",
+      "field": "raw_mad",
+      "actual": 1.7550000000000097,
+      "expected": "1.755",
+      "absolute_error": 9.769962616701378e-15
+    },
+    {
+      "profile": "profile_b",
+      "feature": "resting_heart_rate",
+      "field": "count",
+      "actual": 28,
+      "expected": "28",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "resting_heart_rate",
+      "field": "coverage",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "resting_heart_rate",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_duration",
+      "field": "center",
+      "actual": 380.0,
+      "expected": "380.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_duration",
+      "field": "scale",
+      "actual": 74.1301109252801,
+      "expected": "74.1301109252801000",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_duration",
+      "field": "raw_median",
+      "actual": 380.0,
+      "expected": "380.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_duration",
+      "field": "raw_mad",
+      "actual": 50.0,
+      "expected": "50.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_duration",
+      "field": "count",
+      "actual": 26,
+      "expected": "26",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_duration",
+      "field": "coverage",
+      "actual": 0.9285714285714286,
+      "expected": "0.928571428571428571428571428571428571428571428571428571428571",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_duration",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_timing",
+      "field": "center",
+      "actual": 39.25,
+      "expected": "39.25",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_timing",
+      "field": "scale",
+      "actual": 27.057490487727236,
+      "expected": "27.05749048772723650",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_timing",
+      "field": "raw_median",
+      "actual": 190.5,
+      "expected": "190.5",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_timing",
+      "field": "raw_mad",
+      "actual": 18.25,
+      "expected": "18.25",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_timing",
+      "field": "count",
+      "actual": 26,
+      "expected": "26",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_timing",
+      "field": "coverage",
+      "actual": 0.9285714285714286,
+      "expected": "0.928571428571428571428571428571428571428571428571428571428571",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "sleep_timing",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "steps",
+      "field": "center",
+      "actual": 8062.0,
+      "expected": "8062.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "steps",
+      "field": "scale",
+      "actual": 971.1044531211693,
+      "expected": "971.1044531211693100",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "steps",
+      "field": "raw_median",
+      "actual": 8062.0,
+      "expected": "8062.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "steps",
+      "field": "raw_mad",
+      "actual": 655.0,
+      "expected": "655.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "steps",
+      "field": "count",
+      "actual": 27,
+      "expected": "27",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "steps",
+      "field": "coverage",
+      "actual": 0.9642857142857143,
+      "expected": "0.964285714285714285714285714285714285714285714285714285714286",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_b",
+      "feature": "steps",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "hrv_sdnn",
+      "field": "center",
+      "actual": 4.06285389513073,
+      "expected": "4.06285389513072986443030173569547963499386054663308181135861",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "hrv_sdnn",
+      "field": "scale",
+      "actual": 0.08618751881832389,
+      "expected": "0.0861875188183248227395314015742267619801197518615179799655724",
+      "absolute_error": 9.43689570931383e-16
+    },
+    {
+      "profile": "profile_c",
+      "feature": "hrv_sdnn",
+      "field": "raw_median",
+      "actual": 57.14,
+      "expected": "57.14",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "hrv_sdnn",
+      "field": "raw_mad",
+      "actual": 3.479999999999997,
+      "expected": "3.48",
+      "absolute_error": 3.1086244689504383e-15
+    },
+    {
+      "profile": "profile_c",
+      "feature": "hrv_sdnn",
+      "field": "count",
+      "actual": 21,
+      "expected": "21",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "hrv_sdnn",
+      "field": "coverage",
+      "actual": 0.75,
+      "expected": "0.75",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "hrv_sdnn",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "resting_heart_rate",
+      "field": "center",
+      "actual": 56.754999999999995,
+      "expected": "56.755",
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "profile": "profile_c",
+      "feature": "resting_heart_rate",
+      "field": "scale",
+      "actual": 2.0534040726302507,
+      "expected": "2.053404072630258770",
+      "absolute_error": 7.993605777301127e-15
+    },
+    {
+      "profile": "profile_c",
+      "feature": "resting_heart_rate",
+      "field": "raw_median",
+      "actual": 56.754999999999995,
+      "expected": "56.755",
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "profile": "profile_c",
+      "feature": "resting_heart_rate",
+      "field": "raw_mad",
+      "actual": 1.3849999999999945,
+      "expected": "1.385",
+      "absolute_error": 5.551115123125783e-15
+    },
+    {
+      "profile": "profile_c",
+      "feature": "resting_heart_rate",
+      "field": "count",
+      "actual": 28,
+      "expected": "28",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "resting_heart_rate",
+      "field": "coverage",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "resting_heart_rate",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_duration",
+      "field": "center",
+      "actual": 433.0,
+      "expected": "433.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_duration",
+      "field": "scale",
+      "actual": 15,
+      "expected": "15",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_duration",
+      "field": "raw_median",
+      "actual": 433.0,
+      "expected": "433.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_duration",
+      "field": "raw_mad",
+      "actual": 8.5,
+      "expected": "8.5",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_duration",
+      "field": "count",
+      "actual": 26,
+      "expected": "26",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_duration",
+      "field": "coverage",
+      "actual": 0.9285714285714286,
+      "expected": "0.928571428571428571428571428571428571428571428571428571428571",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_duration",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_timing",
+      "field": "center",
+      "actual": 10.25,
+      "expected": "10.25",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_timing",
+      "field": "scale",
+      "actual": 15,
+      "expected": "15",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_timing",
+      "field": "raw_median",
+      "actual": 192.5,
+      "expected": "192.5",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_timing",
+      "field": "raw_mad",
+      "actual": 3.25,
+      "expected": "3.25",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_timing",
+      "field": "count",
+      "actual": 26,
+      "expected": "26",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_timing",
+      "field": "coverage",
+      "actual": 0.9285714285714286,
+      "expected": "0.928571428571428571428571428571428571428571428571428571428571",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "sleep_timing",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "steps",
+      "field": "center",
+      "actual": 12237.0,
+      "expected": "12237.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "steps",
+      "field": "scale",
+      "actual": 1841.3919553839578,
+      "expected": "1841.3919553839576840",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "steps",
+      "field": "raw_median",
+      "actual": 12237.0,
+      "expected": "12237.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "steps",
+      "field": "raw_mad",
+      "actual": 1242.0,
+      "expected": "1242.0",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "steps",
+      "field": "count",
+      "actual": 27,
+      "expected": "27",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "steps",
+      "field": "coverage",
+      "actual": 0.9642857142857143,
+      "expected": "0.964285714285714285714285714285714285714285714285714285714286",
+      "absolute_error": 0.0
+    },
+    {
+      "profile": "profile_c",
+      "feature": "steps",
+      "field": "quality",
+      "actual": 1.0,
+      "expected": "1",
+      "absolute_error": 0.0
+    }
+  ],
+  "summary": {
+    "profile_a": {
+      "recovery": {
+        "initialization": 39,
+        "initialization+missing_hrv": 3,
+        "missing_sleep": 4,
+        "available": 38,
+        "missing_hrv": 6
+      },
+      "vital": {
+        "initialization": 38,
+        "initialization+missing_steps": 1,
+        "initialization+missing_hrv": 3,
+        "missing_sleep": 4,
+        "available": 37,
+        "missing_hrv": 6,
+        "missing_steps": 1
+      }
+    },
+    "profile_b": {
+      "recovery": {
+        "initialization": 41,
+        "initialization+missing_hrv": 1,
+        "missing_sleep": 4,
+        "available": 33,
+        "missing_hrv": 11
+      },
+      "vital": {
+        "initialization": 40,
+        "initialization+missing_steps": 1,
+        "initialization+missing_hrv": 1,
+        "missing_sleep": 4,
+        "available": 32,
+        "missing_hrv": 11,
+        "missing_steps": 1
+      }
+    },
+    "profile_c": {
+      "recovery": {
+        "initialization": 42,
+        "missing_sleep": 4,
+        "available": 36,
+        "missing_hrv": 8
+      },
+      "vital": {
+        "initialization": 41,
+        "initialization+missing_steps": 1,
+        "missing_sleep": 4,
+        "available": 36,
+        "missing_hrv": 7,
+        "missing_hrv+missing_steps": 1
+      }
+    }
+  }
+}

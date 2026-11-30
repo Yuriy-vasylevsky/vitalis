@@ -1,0 +1,48 @@
+{
+  "repeated_episode": {
+    "synthetic": true,
+    "first_trigger": [
+      "persistent_departure"
+    ],
+    "second_trigger": [
+      "persistent_departure"
+    ],
+    "new_pending_events": 0,
+    "replacement_without_new_ack_accepted": true,
+    "expected": "New pending event; replacement without fresh acknowledgment must fail"
+  },
+  "activation_conflict": {
+    "synthetic": true,
+    "second_activation_conflict_rejected": null,
+    "second_result_saved": true,
+    "components_without_normalized_approval": 5,
+    "approval_rows": 5,
+    "anchor_rows": 10,
+    "expected": "Reject conflicting (user, feature, stream, effective_at) activation atomically; do not silently ignore it"
+  },
+  "replace_replay": {
+    "synthetic": true,
+    "replace_rejected": null,
+    "original_value": 87.84367898497177,
+    "persisted_value_after_replace": 12.345,
+    "replay_returned_value": 87.84367898497177,
+    "replay_detected_disagreement": false,
+    "recursive_triggers": 0,
+    "expected": "Reject overwrite or detect stored numerical header mismatch during replay"
+  },
+  "interruption": {
+    "synthetic": true,
+    "worker_exit": 73,
+    "results_after_recovery": 1,
+    "dates_retained": [
+      [
+        "2026-08-22"
+      ]
+    ],
+    "runs_after_recovery": 1,
+    "foreign_key_check": [],
+    "integrity": "ok",
+    "scratch_file": "C:\\Users\\yuriy\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b\\GitHub\\vitalis\\documentation\\task005-audit\\synthetic-interruption-1c7caabe4f2344c194cd3a77d9aa561e.sqlite",
+    "expected": "Exit 73; only committed Aug 22 result/run remains; integrity ok"
+  }
+}

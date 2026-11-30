@@ -1,0 +1,47 @@
+INFO:     Started server process [17220]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:52534 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52535 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52539 - "GET /api/v1/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52540 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52544 - "GET /api/v1/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52541 - "GET /api/v1/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52542 - "GET /api/v1/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52545 - "GET /api/v1/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52543 - "GET /api/v1/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52547 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52548 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52550 - "GET /api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52546 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52549 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52551 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/scores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52552 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/sleep HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52554 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52555 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/heart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52556 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52557 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/scores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52558 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/scores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52560 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/scores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52559 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/scores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52561 - "GET /api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/scores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64830 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/sleep HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64834 - "GET /api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/sleep HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64831 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/sleep HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64833 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/sleep HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64832 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/sleep HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64835 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64838 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64836 - "GET /api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64837 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64839 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64841 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/heart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64840 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/heart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64842 - "GET /api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/heart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64843 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/heart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64844 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/heart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54374 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54376 - "GET /api/v1/profiles/934b263a-b9fa-53ff-90e6-5fb490d926dd/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54375 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54377 - "GET /api/v1/profiles/4ebce25b-12a5-5c5e-b38d-c49ebe2c90fd/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54378 - "GET /api/v1/profiles/15fa6e91-a130-5af0-bd59-eb68577ec0ba/history HTTP/1.1" 200 OK
