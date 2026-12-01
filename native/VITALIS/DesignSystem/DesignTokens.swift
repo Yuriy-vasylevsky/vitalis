@@ -3,7 +3,7 @@ import SwiftUI
 /// Provisional theme: all screen-level styling is replaceable here.
 enum DesignTokens {
     enum Color {
-        static let background = SwiftUI.Color(red: 0.031, green: 0.043, blue: 0.035)
+        static let background = SwiftUI.Color(red: 0.015, green: 0.031, blue: 0.027)
         static let surface = SwiftUI.Color(red: 0.060, green: 0.077, blue: 0.065)
         static let accent = SwiftUI.Color(red: 0.45, green: 0.855, blue: 0.59)
         static let text = SwiftUI.Color(white: 0.94)
@@ -25,6 +25,7 @@ enum DesignTokens {
     enum Layout {
         static let contentMax: CGFloat = 540
         static let sphereMax: CGFloat = 350
+        static let todaySphereMax: CGFloat = 200
         static let border: CGFloat = 1
         static let minimumTouch: CGFloat = 44
         static let wordmarkTracking: CGFloat = 5

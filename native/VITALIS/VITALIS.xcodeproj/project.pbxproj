@@ -1,34 +1,255 @@
 // !$*UTF8*$!
-{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
-6EE1E0556A4981AE0635E3BE = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/VitalisApp.swift"; sourceTree = "<group>"; };
-BCC38B30519CC7DA809BC06C = { isa = PBXBuildFile; fileRef = 6EE1E0556A4981AE0635E3BE; };
-DAE36F3A1000518691E5C12E = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesignSystem/DesignTokens.swift"; sourceTree = "<group>"; };
-B4132C65D338565E389D2064 = { isa = PBXBuildFile; fileRef = DAE36F3A1000518691E5C12E; };
-0C548196DDED2160EA55A641 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesignSystem/EnergySphere.swift"; sourceTree = "<group>"; };
-F773C9FF1835AEA0685E984B = { isa = PBXBuildFile; fileRef = 0C548196DDED2160EA55A641; };
-2B251969C00D8D5C04C03E7C = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesignSystem/PlaceholderView.swift"; sourceTree = "<group>"; };
-05B1D4777B5D37F04A32E500 = { isa = PBXBuildFile; fileRef = 2B251969C00D8D5C04C03E7C; };
-9E78E24C3E7EDC4901E9DB88 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Dashboard/DashboardState.swift"; sourceTree = "<group>"; };
-863DEDBB7B0ED63EE673C2FB = { isa = PBXBuildFile; fileRef = 9E78E24C3E7EDC4901E9DB88; };
-88C56BD0E65F9DCEE8F01D9A = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Dashboard/DashboardView.swift"; sourceTree = "<group>"; };
-2BF6809E905D63EBBCDEFE8D = { isa = PBXBuildFile; fileRef = 88C56BD0E65F9DCEE8F01D9A; };
-786AAF96425BC1836DB004B8 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Settings/SettingsView.swift"; sourceTree = "<group>"; };
-7E1C175A43DEB3696B7B9101 = { isa = PBXBuildFile; fileRef = 786AAF96425BC1836DB004B8; };
-A8792157CB4F27FB949C035F = { isa = PBXFileReference; explicitFileType = wrapper.application; path = VITALIS.app; sourceTree = BUILT_PRODUCTS_DIR; };
-0A3E27B8CA818264D75C8D81 = { isa = PBXGroup; children = (A8792157CB4F27FB949C035F,); name = Products; sourceTree = "<group>"; };
-0D6E4079E36703EBD37C0072 = { isa = PBXGroup; children = (6EE1E0556A4981AE0635E3BE,DAE36F3A1000518691E5C12E,0C548196DDED2160EA55A641,2B251969C00D8D5C04C03E7C,9E78E24C3E7EDC4901E9DB88,88C56BD0E65F9DCEE8F01D9A,786AAF96425BC1836DB004B8,0A3E27B8CA818264D75C8D81,); sourceTree = "<group>"; };
-878A52FC5FF6A57D50B7B870 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BCC38B30519CC7DA809BC06C,B4132C65D338565E389D2064,F773C9FF1835AEA0685E984B,05B1D4777B5D37F04A32E500,863DEDBB7B0ED63EE673C2FB,2BF6809E905D63EBBCDEFE8D,7E1C175A43DEB3696B7B9101,); runOnlyForDeploymentPostprocessing = 0; };
-D8548042BF4146FC550FDCF3 = { isa = PBXBuildFile; productRef = F4B42394554D8DA9A52BF2ED; };
-E2AA269EB967A8853A258BFA = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (D8548042BF4146FC550FDCF3,); runOnlyForDeploymentPostprocessing = 0; };
-41D311A605520FC7B8B9A980 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
-3B154E706CED51DCE518200D = { isa = XCLocalSwiftPackageReference; relativePath = Core; };
-F4B42394554D8DA9A52BF2ED = { isa = XCSwiftPackageProductDependency; package = 3B154E706CED51DCE518200D; productName = VitalisCore; };
-73EBF6644258C120893E685D = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; }; name = Debug; };
-6C7EFF6369083C8E1F2B1994 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = VITALIS; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; PRODUCT_BUNDLE_IDENTIFIER = org.vitalis.prototype; PRODUCT_NAME = "$(TARGET_NAME)"; MARKETING_VERSION = 0.1.0; CURRENT_PROJECT_VERSION = 1; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug; };
-0B0C687DF8B6B8DC790B519C = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; }; name = Release; };
-DD75E2CB1C510A828AC72D96 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = VITALIS; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; PRODUCT_BUNDLE_IDENTIFIER = org.vitalis.prototype; PRODUCT_NAME = "$(TARGET_NAME)"; MARKETING_VERSION = 0.1.0; CURRENT_PROJECT_VERSION = 1; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_OPTIMIZATION_LEVEL = "-O"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
-D69E6ABAEE8D1F0F03292F91 = { isa = XCConfigurationList; buildConfigurations = (73EBF6644258C120893E685D,0B0C687DF8B6B8DC790B519C,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-28A8BB66987DD87BDA946B2E = { isa = XCConfigurationList; buildConfigurations = (6C7EFF6369083C8E1F2B1994,DD75E2CB1C510A828AC72D96,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-34A04005BCAF206EEC990BD9 = { isa = PBXNativeTarget; buildConfigurationList = 28A8BB66987DD87BDA946B2E; buildPhases = (878A52FC5FF6A57D50B7B870,E2AA269EB967A8853A258BFA,41D311A605520FC7B8B9A980,); buildRules = (); dependencies = (); name = VITALIS; packageProductDependencies = (F4B42394554D8DA9A52BF2ED,); productName = VITALIS; productReference = A8792157CB4F27FB949C035F; productType = "com.apple.product-type.application"; };
-244210E48437B6556980A702 = { isa = PBXProject; attributes = { LastUpgradeCheck = 1500; }; buildConfigurationList = D69E6ABAEE8D1F0F03292F91; compatibilityVersion = "Xcode 14.0"; developmentRegion = uk; knownRegions = (uk,en,Base,); mainGroup = 0D6E4079E36703EBD37C0072; productRefGroup = 0A3E27B8CA818264D75C8D81; projectDirPath = ""; projectRoot = ""; packageReferences = (3B154E706CED51DCE518200D,); targets = (34A04005BCAF206EEC990BD9,); };
-}; rootObject = 244210E48437B6556980A702; }
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05B1D4777B5D37F04A32E500 /* DesignSystem/PlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B251969C00D8D5C04C03E7C /* DesignSystem/PlaceholderView.swift */; };
+		2BF6809E905D63EBBCDEFE8D /* Features/Dashboard/DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88C56BD0E65F9DCEE8F01D9A /* Features/Dashboard/DashboardView.swift */; };
+		7E1C175A43DEB3696B7B9101 /* Features/Settings/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786AAF96425BC1836DB004B8 /* Features/Settings/SettingsView.swift */; };
+		863DEDBB7B0ED63EE673C2FB /* Features/Dashboard/DashboardState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E78E24C3E7EDC4901E9DB88 /* Features/Dashboard/DashboardState.swift */; };
+		B4132C65D338565E389D2064 /* DesignSystem/DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE36F3A1000518691E5C12E /* DesignSystem/DesignTokens.swift */; };
+		BCC38B30519CC7DA809BC06C /* App/VitalisApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE1E0556A4981AE0635E3BE /* App/VitalisApp.swift */; };
+		D8548042BF4146FC550FDCF3 /* VitalisCore in Frameworks */ = {isa = PBXBuildFile; productRef = F4B42394554D8DA9A52BF2ED /* VitalisCore */; };
+		F773C9FF1835AEA0685E984B /* DesignSystem/EnergySphere.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C548196DDED2160EA55A641 /* DesignSystem/EnergySphere.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C548196DDED2160EA55A641 /* DesignSystem/EnergySphere.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/EnergySphere.swift; sourceTree = "<group>"; };
+		2B251969C00D8D5C04C03E7C /* DesignSystem/PlaceholderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/PlaceholderView.swift; sourceTree = "<group>"; };
+		6EE1E0556A4981AE0635E3BE /* App/VitalisApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/VitalisApp.swift; sourceTree = "<group>"; };
+		786AAF96425BC1836DB004B8 /* Features/Settings/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/SettingsView.swift; sourceTree = "<group>"; };
+		88C56BD0E65F9DCEE8F01D9A /* Features/Dashboard/DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dashboard/DashboardView.swift; sourceTree = "<group>"; };
+		9E78E24C3E7EDC4901E9DB88 /* Features/Dashboard/DashboardState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dashboard/DashboardState.swift; sourceTree = "<group>"; };
+		A8792157CB4F27FB949C035F /* VITALIS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = VITALIS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAE36F3A1000518691E5C12E /* DesignSystem/DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/DesignTokens.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E2AA269EB967A8853A258BFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8548042BF4146FC550FDCF3 /* VitalisCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A3E27B8CA818264D75C8D81 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8792157CB4F27FB949C035F /* VITALIS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0D6E4079E36703EBD37C0072 = {
+			isa = PBXGroup;
+			children = (
+				6EE1E0556A4981AE0635E3BE /* App/VitalisApp.swift */,
+				DAE36F3A1000518691E5C12E /* DesignSystem/DesignTokens.swift */,
+				0C548196DDED2160EA55A641 /* DesignSystem/EnergySphere.swift */,
+				2B251969C00D8D5C04C03E7C /* DesignSystem/PlaceholderView.swift */,
+				9E78E24C3E7EDC4901E9DB88 /* Features/Dashboard/DashboardState.swift */,
+				88C56BD0E65F9DCEE8F01D9A /* Features/Dashboard/DashboardView.swift */,
+				786AAF96425BC1836DB004B8 /* Features/Settings/SettingsView.swift */,
+				0A3E27B8CA818264D75C8D81 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		34A04005BCAF206EEC990BD9 /* VITALIS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 28A8BB66987DD87BDA946B2E /* Build configuration list for PBXNativeTarget "VITALIS" */;
+			buildPhases = (
+				878A52FC5FF6A57D50B7B870 /* Sources */,
+				E2AA269EB967A8853A258BFA /* Frameworks */,
+				41D311A605520FC7B8B9A980 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VITALIS;
+			packageProductDependencies = (
+				F4B42394554D8DA9A52BF2ED /* VitalisCore */,
+			);
+			productName = VITALIS;
+			productReference = A8792157CB4F27FB949C035F /* VITALIS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		244210E48437B6556980A702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = D69E6ABAEE8D1F0F03292F91 /* Build configuration list for PBXProject "VITALIS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = uk;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				uk,
+				en,
+				Base,
+			);
+			mainGroup = 0D6E4079E36703EBD37C0072;
+			packageReferences = (
+				3B154E706CED51DCE518200D /* XCLocalSwiftPackageReference "Core" */,
+			);
+			productRefGroup = 0A3E27B8CA818264D75C8D81 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				34A04005BCAF206EEC990BD9 /* VITALIS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		41D311A605520FC7B8B9A980 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		878A52FC5FF6A57D50B7B870 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCC38B30519CC7DA809BC06C /* App/VitalisApp.swift in Sources */,
+				B4132C65D338565E389D2064 /* DesignSystem/DesignTokens.swift in Sources */,
+				F773C9FF1835AEA0685E984B /* DesignSystem/EnergySphere.swift in Sources */,
+				05B1D4777B5D37F04A32E500 /* DesignSystem/PlaceholderView.swift in Sources */,
+				863DEDBB7B0ED63EE673C2FB /* Features/Dashboard/DashboardState.swift in Sources */,
+				2BF6809E905D63EBBCDEFE8D /* Features/Dashboard/DashboardView.swift in Sources */,
+				7E1C175A43DEB3696B7B9101 /* Features/Settings/SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0B0C687DF8B6B8DC790B519C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6C7EFF6369083C8E1F2B1994 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = App/VITALIS.entitlements;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "VITALIS читає вибрані показники Apple Health для персонального моніторингу. Дані залишаються на пристрої.";
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2K27KA559K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VITALIS;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.vitalis.prototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		73EBF6644258C120893E685D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DD75E2CB1C510A828AC72D96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = App/VITALIS.entitlements;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "VITALIS читає вибрані показники Apple Health для персонального моніторингу. Дані залишаються на пристрої.";
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2K27KA559K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VITALIS;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.vitalis.prototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		28A8BB66987DD87BDA946B2E /* Build configuration list for PBXNativeTarget "VITALIS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C7EFF6369083C8E1F2B1994 /* Debug */,
+				DD75E2CB1C510A828AC72D96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D69E6ABAEE8D1F0F03292F91 /* Build configuration list for PBXProject "VITALIS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73EBF6644258C120893E685D /* Debug */,
+				0B0C687DF8B6B8DC790B519C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3B154E706CED51DCE518200D /* XCLocalSwiftPackageReference "Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F4B42394554D8DA9A52BF2ED /* VitalisCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3B154E706CED51DCE518200D /* XCLocalSwiftPackageReference "Core" */;
+			productName = VitalisCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 244210E48437B6556980A702 /* Project object */;
+}

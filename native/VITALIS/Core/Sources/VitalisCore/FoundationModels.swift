@@ -25,7 +25,7 @@ public enum ReadAccessState: Equatable, Sendable {
 
 public enum HealthMetric: String, Hashable, CaseIterable, Codable, Sendable {
     case heartRate, hrvSDNN, restingHeartRate, sleep, respiratoryRate
-    case steps, activeEnergy, workouts, walkingRunningDistance, vo2Max, sleepingWristTemperature
+    case steps, activeEnergy, workouts, walkingRunningDistance, vo2Max, sleepingWristTemperature, oxygenSaturation, mindfulSession
 }
 
 public enum HealthServiceError: Error, Equatable { case capabilityNotVerified }
@@ -36,7 +36,7 @@ public protocol HealthAuthorizationProviding: Sendable {
     func requestReadAccess(to metrics: Set<HealthMetric>) async throws -> ReadAccessState
 }
 
-public struct HealthSample: Equatable, Sendable {
+public struct HealthSample: Equatable, Codable, Sendable {
     public let dataset: DatasetID
     public let nativeID: UUID
     public let metric: HealthMetric
